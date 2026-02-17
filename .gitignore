@@ -416,3 +416,16 @@ FodyWeavers.xsd
 *.msix
 *.msm
 *.msp
+
+# Personal traveler profiles
+TravelerDetails/*.md
+!TravelerDetails/_template.md
+!TravelerDetails/index.md
+
+# Trip planning folders and files (keep template)
+Trips/*/
+!Trips/_template/
+Trips/index.md
+
+# Obsidian vault
+.obsidian/
