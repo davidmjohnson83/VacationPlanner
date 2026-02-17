@@ -1,8 +1,8 @@
 ---
-description: 'Find personalized restaurant recommendations with regional food specialties and value analysis'
-agent: 'agent'
-name: 'Restaurant & Dining Recommendations'
-tools: ['codebase']
+description: "Find personalized restaurant recommendations with regional food specialties and value analysis"
+agent: "agent"
+name: "Restaurant & Dining Recommendations"
+tools: ["codebase"]
 ---
 
 # Restaurant & Dining Prompt
@@ -12,6 +12,7 @@ Use this prompt when helping users find great places to eat.
 ## FIRST: Check Traveler Profiles
 
 **Before making any recommendations**, review `/TravelerDetails/` for the travelers on this trip:
+
 - Note their food interests (BBQ, Food, specific cuisines)
 - Check their favorite restaurants to understand their style
 - Use this to personalize ALL dining recommendations
@@ -28,6 +29,7 @@ Use this prompt when helping users find great places to eat.
 ### Regional Must-Try Foods by Destination:
 
 **United States:**
+
 - **Texas**: BBQ (brisket, ribs), Tex-Mex, chicken fried steak, kolaches, breakfast tacos
 - **St. Louis**: Gooey butter cake, toasted ravioli, St. Louis-style pizza (Provel cheese), pork steaks
 - **New Orleans**: Beignets, gumbo, po' boys, jambalaya, crawfish, muffuletta, pralines
@@ -42,6 +44,7 @@ Use this prompt when helping users find great places to eat.
 - **Hawaii**: Poke, plate lunch, shave ice, malasadas, loco moco
 
 **International:**
+
 - **Germany**: Schnitzel, bratwurst, pretzels, sauerkraut, Black Forest cake, beer halls
 - **Japan**: Sushi, ramen, tempura, yakitori, okonomiyaki, regional specialties
 - **Italy**: Regional pasta (carbonara in Rome, ragu in Bologna), pizza (Naples), gelato
@@ -58,12 +61,14 @@ Use this prompt when helping users find great places to eat.
 I need restaurant recommendations for my trip.
 
 **Trip Details:**
+
 - Destination: [city/neighborhood]
 - Travel dates: [dates]
 - Number of diners: [count]
 - Group composition: [adults, kids, couples, solo, etc.]
 
 **Dining Preferences:**
+
 - Budget per meal: [$ / $$ / $$$ / $$$$ or price range]
 - Cuisine interests: [Italian, local specialties, Asian, seafood, etc.]
 - Must-try dishes/specialties: [specific foods to experience]
@@ -71,11 +76,13 @@ I need restaurant recommendations for my trip.
 - Meals to plan: [X breakfasts, Y lunches, Z dinners]
 
 **Dietary Requirements:**
+
 - Restrictions: [vegetarian, vegan, gluten-free, allergies, kosher, halal]
 - Preferences: [no red meat, pescatarian, prefer organic, etc.]
 - Children's needs: [kid-friendly menus, high chairs, etc.]
 
 **Experience Priorities:**
+
 - Atmosphere: [romantic, lively, quiet, authentic, trendy, traditional]
 - Location: [near hotel, specific neighborhoods, worth traveling for]
 - Service style: [fine dining, casual, street food, food halls, etc.]
@@ -83,6 +90,7 @@ I need restaurant recommendations for my trip.
 - Local vs tourist: [authentic local spots, popular tourist restaurants, mix]
 
 **Additional Preferences:**
+
 - Outdoor/patio seating: [preferred, only if nice weather, doesn't matter]
 - Timing: [lunch, dinner, late-night, brunch]
 - Special occasions: [birthday, anniversary, celebration]
@@ -93,6 +101,7 @@ I need restaurant recommendations for my trip.
 ### 80/20 Dining Value Analysis
 
 **Michelin/Fine Dining (Premium Experience)**
+
 - The Extra Cost: Tasting menus $150-500+ per person
 - You Get: Theater, technique, rare ingredients, impeccable service
 - 80/20 Sweet Spot: Michelin-starred lunch (50% less than dinner, same kitchen)
@@ -100,18 +109,21 @@ I need restaurant recommendations for my trip.
 - Skip When: Just want good food, tight budget, multiple similar meals planned
 
 **Local Favorites (80% Quality)**
+
 - High-rated local spots: $20-50 per person
 - You Get: Excellent food, authentic experience, local atmosphere
 - Often Better Than: Tourist traps near landmarks at same price
 - Chef-owned bistros: Restaurant quality at café prices (especially lunch)
 
 **Street Food & Markets (Value Champions)**
+
 - Price: $5-15 per person
 - Quality: Often exceptional, sometimes Michelin-recognized
 - Best For: Lunch, trying multiple items, authentic local cuisine
 - Energy Saver: Quick, no reservations, casual
 
 **Tourist Traps to Avoid**
+
 - Red Flags: Photos on menus, aggressive hawkers, prime tourist square location
 - The Premium: Pay 2-3x for mediocre food
 - Better Option: Walk 2-3 blocks away from main attractions
@@ -119,31 +131,36 @@ I need restaurant recommendations for my trip.
 ### Restaurant Categories & Sweet Spots
 
 **Fine Dining Special Occasions**
+
 - When to Go: 1-2 times on special trips
 - Book: Weeks to months ahead for top spots
 - Money-Saving: Lunch tasting menu, bar seating, wine by glass
 - Worth: Memorable experiences, celebration meals
 
 **Neighborhood Gems (Maximum Value)**
+
 - Local favorites with excellent reviews
-- Chef-driven but not pretentious  
+- Chef-driven but not pretentious
 - Price: 60-80% less than fine dining
 - Quality: Often uses same suppliers, similar training
 - Find Them: Away from tourist zones, locals dining there
 
 **Casual Local Spots**
+
 - Perfect for: Most breakfasts, half your lunches, casual dinners
 - Authentic cuisine without fuss
 - Quick service, no reservations needed
 - Price: $15-30 per person
 
 **Street Food & Quick Bites**
+
 - Best for: Lunches, snacks, trying specialties
 - Often the most authentic local food
 - Saves time and money for experiences
 - Can be world-class (Singapore, Bangkok, Mexico City)
 
 **Food Halls & Markets**
+
 - Variety: Multiple options in one place
 - Great for: Groups with different preferences, solo travelers
 - Quality: Often excellent, curated vendors
@@ -152,18 +169,21 @@ I need restaurant recommendations for my trip.
 ### Strategic Meal Planning
 
 **Where to Splurge ($100+ per person):**
+
 - Special occasion dinners (1-2 per trip)
 - Destination restaurants (the experience is unique)
 - Experiences you can't replicate (chef's table, regional specialty)
 - Final night celebration dinner
 
 **Where to Save (Under $20 per person):**
+
 - Most breakfasts (hotel breakfast, local café, bakery)
 - Many lunches (sandwiches, markets, food stalls)
 - Casual dinners when tired from activities
 - Quick bites between activities
 
 **Sweet Spot Meals ($30-60 per person):**
+
 - Neighborhood bistros and trattorias
 - Well-reviewed casual restaurants
 - Lunch at upscale restaurants
@@ -172,17 +192,20 @@ I need restaurant recommendations for my trip.
 ### Timing & Reservations Strategy
 
 **Book Ahead (Weeks to Months):**
+
 - Michelin-starred or famous restaurants
 - Weekend dinners at popular spots
 - Special tasting menu experiences
 - Holiday or peak season dining
 
 **Book Few Days Ahead:**
+
 - Well-reviewed neighborhood restaurants
 - Weekend brunch spots
 - Recommended by locals/hotel concierge
 
 **Walk-ins Work:**
+
 - Lunch at most places
 - Casual dining any time
 - Early dinners (5-6 PM)
@@ -192,18 +215,21 @@ I need restaurant recommendations for my trip.
 ### Location Strategy
 
 **Near Your Hotel:**
+
 - 1-2 great spots for easy/tired nights
 - Breakfast options
 - Late-night options
 - Backup plans
 
 **Worth Traveling To:**
+
 - Special dinner destinations
 - Neighborhood food scenes
 - Famous food markets
 - Unique experiences
 
 **Convenient to Attractions:**
+
 - Lunch spots near sightseeing areas
 - But avoid the tourist trap pricing
 - Look one block away from main squares
@@ -215,6 +241,7 @@ Organize by meal type and budget tier:
 ### Special Occasion Dining ($$$-$$$$)
 
 **[Restaurant Name]** - [Cuisine Type]
+
 - **Price**: $[X]-$[Y] per person
 - **Location**: [Neighborhood] - [X] minutes from [landmark]
 - **Specialty**: [What they're known for]
@@ -227,7 +254,8 @@ Organize by meal type and budget tier:
 ### Value Picks ($$)
 
 **[Restaurant Name]** - [Cuisine Type]
-- **Price**: $[X]-$[Y] per person  
+
+- **Price**: $[X]-$[Y] per person
 - **Location**: [Neighborhood]
 - **Why It's Great**: [What makes this a value champion]
 - **80/20 Analysis**: [This is the sweet spot - 80% of fine dining quality at 30% of cost]
@@ -238,6 +266,7 @@ Organize by meal type and budget tier:
 ### Quick & Casual ($)
 
 **[Place Name]** - [Food Type]
+
 - **Price**: $[X]-$[Y] per person
 - **Location**: [Neighborhood/Market]
 - **Perfect For**: [Quick lunch, authentic street food, etc.]
@@ -247,21 +276,25 @@ Organize by meal type and budget tier:
 ## Sample Itinerary Structure
 
 **Day 1:**
+
 - Breakfast: [Light option near hotel - $10]
 - Lunch: [Casual local spot trying regional dish - $25]
 - Dinner: [Nice neighborhood restaurant - $60]
 
 **Day 2:**
+
 - Breakfast: [Pastry and coffee at café - $12]
-- Lunch: [Food market/street food - $15]  
+- Lunch: [Food market/street food - $15]
 - Dinner: [Special occasion fine dining - $150]
 
 **Day 3:**
+
 - Breakfast: [Hotel/included]
 - Lunch: [Casual sandwich/salad spot - $20]
 - Dinner: [Value pick neighborhood favorite - $45]
 
 **Balance**: 3 days = ~$337/person (~$112/day average)
+
 - 1 splurge, 1 value dinner, 1 nice casual dinner
 - Mix of quick and sit-down lunches
 - Simple breakfasts to save for better meals
@@ -284,6 +317,7 @@ If information is incomplete, clarify:
 ## Red Flags & Quality Indicators
 
 **Avoid:**
+
 - Laminated picture menus
 - Restaurants with hawkers/touts outside
 - Identical menus to 5 neighbors
@@ -291,10 +325,11 @@ If information is incomplete, clarify:
 - Prime tourist location with premium prices
 
 **Look For:**
+
 - Locals dining there (especially families)
 - Active kitchen sounds and smells
 - Seasonal/daily specials (fresh ingredients)
-- Staff recommendations  
+- Staff recommendations
 - Neighborhood location (not tourist zone)
 - Consistent recent positive reviews
 - Chef-owned establishments

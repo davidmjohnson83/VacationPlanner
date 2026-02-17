@@ -1,5 +1,5 @@
 ---
-description: 'Vacation planning with personalized recommendations and regional specialties'
+description: "Vacation planning with personalized recommendations and regional specialties"
 ---
 
 # VacationPlanner Copilot Instructions

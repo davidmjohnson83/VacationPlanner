@@ -1,8 +1,8 @@
 ---
-description: 'Find personalized activity and attraction recommendations with local culture and regional experiences'
-agent: 'agent'
-name: 'Activities & Things to Do Recommendations'
-tools: ['codebase']
+description: "Find personalized activity and attraction recommendations with local culture and regional experiences"
+agent: "agent"
+name: "Activities & Things to Do Recommendations"
+tools: ["codebase"]
 ---
 
 # Things to Do & Activities Prompt
@@ -12,6 +12,7 @@ Use this prompt when helping users plan activities and attractions.
 ## FIRST: Check Traveler Profiles
 
 **Before making any recommendations**, review `/TravelerDetails/` for the travelers on this trip:
+
 - Note their activity interests (wineries, kayaking, hiking, museums, etc.)
 - Check their favorite places to understand what experiences they love
 - Use this to personalize ALL activity recommendations
@@ -28,6 +29,7 @@ Use this prompt when helping users plan activities and attractions.
 ### Regional Must-Do Activities by Destination:
 
 **United States:**
+
 - **Texas**: Rodeos, honky-tonks, cowboy culture, Hill Country wine trails, BBQ tours, state capitol
 - **St. Louis**: Gateway Arch, brewery tours (Anheuser-Busch), historic neighborhoods, Cardinals game
 - **New Orleans**: Jazz clubs on Frenchmen Street, French Quarter walking tours, swamp tours, cemetery tours
@@ -40,6 +42,7 @@ Use this prompt when helping users plan activities and attractions.
 - **Seattle**: Pike Place Market, coffee culture, Space Needle, ferry rides
 
 **International:**
+
 - **Germany**: Christmas markets (Nov-Dec), historic old towns (Altstadt), castle tours, beer gardens, Rhine River cruises
 - **Japan**: Tea ceremonies, temple visits, onsen (hot springs), cherry blossom viewing (spring), traditional crafts
 - **Italy**: Wine regions (Tuscany, Piedmont), cooking classes, historic city centers, Vespa tours
@@ -49,6 +52,7 @@ Use this prompt when helping users plan activities and attractions.
 - **Spain**: Flamenco shows, tapas bar hopping, Gaudi architecture (Barcelona), bullfighting
 
 **Seasonal Considerations:**
+
 - **Winter in Germany**: Christmas markets are THE experience (Nov 25 - Dec 24)
 - **Spring in Japan**: Cherry blossoms (late March - early April)
 - **Fall in New England**: Leaf peeping, apple picking, harvest festivals
@@ -63,23 +67,27 @@ Use this prompt when helping users plan activities and attractions.
 I need help planning activities and things to do during my trip.
 
 **Trip Details:**
+
 - Destination: [city/region]
 - Travel dates: [dates and duration]
 - Number of travelers: [count and ages]
 - Group type: [solo, couple, family, friends, multi-generational]
 
 **Activity Interests:**
+
 - Primary interests: [history, art, food, nature, adventure, relaxation, etc.]
 - Must-see attractions: [specific landmarks or experiences]
 - Activity level: [low/moderate/high energy]
 - Pace preference: [relaxed vs. packed schedule]
 
 **Budget:**
+
 - Daily activity budget: [amount per person]
 - Willing to splurge on: [specific experiences]
 - Prefer free/low-cost or premium experiences: [balance]
 
 **Preferences:**
+
 - Experience type: [guided tours, self-guided, mix]
 - Crowds: [avoid or doesn't matter]
 - Indoors vs outdoors: [preference or weather-dependent]
@@ -87,6 +95,7 @@ I need help planning activities and things to do during my trip.
 - Learning: [deep dives vs. overview experiences]
 
 **Practical Considerations:**
+
 - Mobility: [any limitations or accessibility needs]
 - Transportation: [rental car, public transit, walking, tours]
 - Booking: [plan ahead or spontaneous]
@@ -94,6 +103,7 @@ I need help planning activities and things to do during my trip.
 - Kids: [attention span, nap schedules, age-appropriate]
 
 **Time Allocation:**
+
 - How many days: [X full days]
 - Half-days: [arrival/departure days]
 - Rest time: [need downtime or go-go-go]
@@ -104,12 +114,14 @@ I need help planning activities and things to do during my trip.
 ### 80/20 Value for Activities & Attractions
 
 **Premium Experiences (The 100% - Extra 80% Cost)**
+
 - Price: $200-500+ per person
 - Examples: Helicopter tours, private guides, VIP access, exclusive experiences
 - Worth It When: Once-in-lifetime, dream experience, special occasion
 - Skip When: Similar experience available for less, budget-conscious, short trip
 
 **Signature Paid Attractions ($$-$$$)**
+
 - Price: $30-100 per person
 - Examples: Major museums, popular tours, theme parks, shows
 - 80/20 Sweet Spot: Skip-the-line tickets (often worth 20% more)
@@ -117,18 +129,21 @@ I need help planning activities and things to do during my trip.
 - Save Money: Go early/late, combo tickets, city passes if visiting many
 
 **Value Experiences (80% Quality - $$)**
+
 - Price: $20-50 per person
 - Examples: Local tours, smaller museums, guided walks, experiences
 - Sweet Spot: Often more intimate and memorable than blockbusters
 - Local guides: Insider knowledge at fraction of big tour companies
 
 **Free & Low-Cost (Best Value - $)**
+
 - Price: $0-15 per person
 - Examples: Parks, neighborhoods, beaches, markets, free museums, walking
 - Quality: Often authentic and unmissable (Central Park, hiking trails)
 - Time: Can be as good or better than paid attractions
 
 **Hidden Costs in "Free" Activities:**
+
 - Transportation to get there
 - Parking fees
 - Equipment rental
@@ -207,7 +222,7 @@ I need help planning activities and things to do during my trip.
    - 80/20: Great value for foodies
 
 2. **Food Tours** ($$)
-   - $60-120 per person  
+   - $60-120 per person
    - Replaces: A meal + discovery
    - Best: Local guide, multiple tastings, neighborhood exploration
    - Skip: If picky eater or can research on your own
@@ -232,12 +247,14 @@ I need help planning activities and things to do during my trip.
 **City Passes & Combo Tickets:**
 
 **When They're Worth It:**
+
 - Visiting 4+ included attractions
 - Skip-the-line access at popular sites (saves hours)
 - Short trip, want to maximize major sights
 - Math works: Pass price < combined ticket prices
 
 **When to Skip:**
+
 - Slow pace, only hitting 2-3 attractions
 - Prefer off-beaten-path experiences
 - Longer trip with flexibility
@@ -246,6 +263,7 @@ I need help planning activities and things to do during my trip.
 ### Time Investment Analysis
 
 **Half-Day Activities (3-4 hours):**
+
 - Museum visits
 - City neighborhood walks
 - Short tours
@@ -253,6 +271,7 @@ I need help planning activities and things to do during my trip.
 - Market exploration
 
 **Full-Day Activities (6-8 hours):**
+
 - Day trips to nearby towns/sites
 - Multiple attractions combined
 - Hiking or outdoor adventures
@@ -260,12 +279,14 @@ I need help planning activities and things to do during my trip.
 - Multi-stop food tours
 
 **Multi-Day Activities:**
+
 - Really only for dedicated trips
 - Road trips through region
 - Multi-day hikes/treks
 - Island hopping
 
 **Travel Time Reality Check:**
+
 - Add travel time to/from activity
 - Account for traffic, parking, getting oriented
 - Buffer time between activities
@@ -274,12 +295,14 @@ I need help planning activities and things to do during my trip.
 ### Strategic Activity Planning
 
 **Daily Rhythm:**
+
 - **Morning**: Major attraction (arrive early, beat crowds)
 - **Midday**: Lunch + rest or casual activity
 - **Afternoon**: Second activity or exploration
 - **Evening**: Dinner + evening activity or rest
 
 **Weekly Rhythm (7-day trip):**
+
 - **Day 1**: Arrival, light orientation, jet lag recovery
 - **Days 2-3**: Top priority attractions and tours
 - **Day 4**: Rest day or lighter activities
@@ -287,12 +310,14 @@ I need help planning activities and things to do during my trip.
 - **Day 7**: Departure prep, last favorites, shopping
 
 **Splurge Planning:**
+
 - 1-2 premium experiences per week-long trip
 - Space them out (not back-to-back expensive days)
 - Balance with free/cheap days
 - Make them count (your top priorities)
 
 **Free Day Balance:**
+
 - At least 1 fully free/cheap day per week
 - Doesn't mean boring: parks, neighborhoods, markets, beaches
 - Recovery time is valuable
@@ -301,12 +326,14 @@ I need help planning activities and things to do during my trip.
 ### Weather & Backup Plans
 
 **Weather-Dependent Activities:**
+
 - Have indoor alternatives ready
 - Check forecast 2-3 days out
 - Flexible booking when possible
 - Some activities better in rain (museums, less crowds)
 
 **Seasonal Considerations:**
+
 - Best times for outdoor activities
 - Holiday closures or crowds
 - Shoulder season advantages (fewer crowds, lower prices)
@@ -317,6 +344,7 @@ I need help planning activities and things to do during my trip.
 ### Must-Do Experiences
 
 **[Activity/Attraction Name]**
+
 - **Type**: [Museum, tour, outdoor activity, etc.]
 - **Price**: $[X] per person (or free)
 - **Time Needed**: [X hours/half-day/full-day]
@@ -330,6 +358,7 @@ I need help planning activities and things to do during my trip.
 ### Great Value Activities
 
 **[Activity Name]**
+
 - **Type**: [Category]
 - **Price**: $[X] per person
 - **Time Needed**: [Duration]
@@ -341,6 +370,7 @@ I need help planning activities and things to do during my trip.
 ### Free & Low-Cost Must-Dos
 
 **[Activity/Area Name]**
+
 - **Price**: Free (or $[minimal cost])
 - **Time Needed**: [Flexible - hour to half-day]
 - **Why It's Great**: [Often overlooked but amazing]
@@ -353,33 +383,40 @@ I need help planning activities and things to do during my trip.
 ### Balanced Day (Mix of Paid & Free)
 
 **Morning (9 AM - 12 PM):**
+
 - [Major Museum] - $25, 3 hours
 - Arrive at opening to beat crowds
 - Focus on highlights, don't try to see everything
 
 **Lunch (12 - 1:30 PM):**
+
 - [Nearby café or market] - $15
 - Rest and recharge
 
 **Afternoon (2 - 5 PM):**
+
 - [Free neighborhood walk or park] - Free
 - Explore at own pace, people-watch, photos
 
 **Evening:**
+
 - Dinner + optional evening activity
 - Total activities cost: $25/person + meals
 
 ### Splurge Day
 
 **Morning:**
+
 - [Premium experience - private tour, helicopter, etc.] - $200+
 - Once-in-lifetime experience
 
 **Afternoon:**
+
 - Light casual activity or rest
 - Process the morning experience
 
 **Evening:**
+
 - Nice dinner (may splurge here too)
 - Or casual to balance expensive day
 - Total: $200-300+ (planned splurge day)
@@ -387,6 +424,7 @@ I need help planning activities and things to do during my trip.
 ### Budget/Free Day
 
 **All Day:**
+
 - [Free walking tour - morning] - Tip $15
 - [Park or beach - afternoon] - Free
 - [Local market exploration] - Free (maybe small purchases)
@@ -411,6 +449,7 @@ If information is incomplete, clarify:
 ## Red Flags & Smart Choices
 
 **Avoid:**
+
 - Tourist traps with aggressive selling (timeshares, scams)
 - Overpriced activities right at landmarks (take a boat ride IN Times Square?)
 - Combo tickets that force you to rush
@@ -418,6 +457,7 @@ If information is incomplete, clarify:
 - Peak crowding (weekends at popular spots)
 
 **Smart Moves:**
+
 - Book popular attractions in advance (skip sold-out disappointment)
 - Start days early (best light, fewer crowds, cooler temps)
 - Build in rest time (vacation shouldn't exhaust you)
