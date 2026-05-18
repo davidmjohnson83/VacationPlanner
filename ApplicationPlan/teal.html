@@ -1,0 +1,165 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Navy & Teal Modern Landing Page</title>
+    <style>
+        /* CSS Reset & Variables */
+        :root {
+            --navy: #001f3f;
+            --teal: #008080;
+            --white: #ffffff;
+            --light-gray: #f4f7f6;
+        }
+
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            margin: 0;
+            padding: 0;
+            color: var(--navy);
+            line-height: 1.6;
+        }
+
+        /* Navigation */
+        nav {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            padding: 1rem 10%;
+            background: var(--white);
+            border-bottom: 2px solid var(--light-gray);
+        }
+
+        nav .logo {
+            font-weight: bold;
+            font-size: 1.5rem;
+            color: var(--navy);
+        }
+
+        nav .logo span {
+            color: var(--teal);
+        }
+
+        nav ul {
+            list-style: none;
+            display: flex;
+            gap: 20px;
+        }
+
+        nav a {
+            text-decoration: none;
+            color: var(--navy);
+            font-weight: 500;
+        }
+
+        /* Hero Section */
+        .hero {
+            background-color: var(--navy);
+            color: var(--white);
+            padding: 100px 10%;
+            text-align: center;
+        }
+
+        .hero h1 {
+            font-size: 3rem;
+            margin-bottom: 20px;
+        }
+
+        .hero p {
+            font-size: 1.2rem;
+            max-width: 600px;
+            margin: 0 auto 30px;
+            opacity: 0.9;
+        }
+
+        .btn {
+            background-color: var(--teal);
+            color: var(--white);
+            padding: 15px 30px;
+            border: none;
+            border-radius: 5px;
+            font-size: 1rem;
+            cursor: pointer;
+            text-decoration: none;
+            transition: transform 0.2s, background 0.3s;
+        }
+
+        .btn:hover {
+            background-color: #006666;
+            transform: translateY(-2px);
+        }
+
+        /* Features Section */
+        .features {
+            padding: 80px 10%;
+            background: var(--white);
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 30px;
+            text-align: center;
+        }
+
+        .feature-card {
+            padding: 20px;
+            border: 1px solid var(--light-gray);
+            border-radius: 10px;
+            transition: box-shadow 0.3s;
+        }
+
+        .feature-card:hover {
+            box-shadow: 0 10px 20px rgba(0,0,0,0.05);
+        }
+
+        .feature-card h3 {
+            color: var(--teal);
+        }
+
+        /* Footer */
+        footer {
+            background: var(--navy);
+            color: var(--white);
+            text-align: center;
+            padding: 40px 0;
+            margin-top: 50px;
+        }
+    </style>
+</head>
+<body>
+
+    <nav>
+        <div class="logo">NAVY<span>TEAL</span></div>
+        <ul>
+            <li><a href="#">Product</a></li>
+            <li><a href="#">About</a></li>
+            <li><a href="#">Contact</a></li>
+        </ul>
+    </nav>
+
+    <header class="hero">
+        <h1>Design Your Future with Precision</h1>
+        <p>A sophisticated palette for brands that value trust, depth, and innovation. Ready to dive in?</p>
+        <a href="#" class="btn">Get Started Today</a>
+    </header>
+
+    <section class="features">
+        <div class="feature-card">
+            <h3>Reliable Navy</h3>
+            <p>The foundation of your brand, providing stability and professional confidence.</p>
+        </div>
+        <div class="feature-card">
+            <h3>Vibrant Teal</h3>
+            <p>The spark of creativity that keeps your interface modern and engaging.</p>
+        </div>
+        <div class="feature-card">
+            <h3>Clean White</h3>
+            <p>Ample white space ensures your message is never cluttered or confused.</p>
+        </div>
+    </section>
+
+    <footer>
+        <p>&copy; 2026 NavyTeal Design. All rights reserved.</p>
+    </footer>
+
+</body>
+</html>

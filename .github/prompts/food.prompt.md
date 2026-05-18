@@ -1,6 +1,6 @@
 ---
 description: "Find personalized restaurant recommendations with regional food specialties and value analysis"
-agent: "agent"
+agent: "Sophia - Travel Planning Expert"
 name: "Restaurant & Dining Recommendations"
 tools: ["codebase"]
 ---

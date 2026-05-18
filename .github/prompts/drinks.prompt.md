@@ -1,6 +1,6 @@
 ---
 description: "Find personalized bar and nightlife recommendations with regional drink experiences and value analysis"
-agent: "agent"
+agent: "Sophia - Travel Planning Expert"
 name: "Drinks, Bars & Nightlife Recommendations"
 tools: ["codebase"]
 ---

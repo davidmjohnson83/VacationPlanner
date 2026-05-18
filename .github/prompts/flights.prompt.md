@@ -1,6 +1,6 @@
 ---
 description: "Find best flight options with value analysis and travel time optimization"
-agent: "agent"
+agent: "Sophia - Travel Planning Expert"
 name: "Flight Search & Value Analysis"
 tools: ["codebase"]
 ---

@@ -1,6 +1,6 @@
 ---
 description: "Find optimal hotel accommodations with location and value analysis"
-agent: "agent"
+agent: "Sophia - Travel Planning Expert"
 name: "Hotel & Accommodation Search"
 tools: ["codebase"]
 ---

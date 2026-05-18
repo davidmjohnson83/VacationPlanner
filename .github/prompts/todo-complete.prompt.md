@@ -1,6 +1,6 @@
 ---
 description: "Mark a todo as complete and update trip itinerary with details"
-agent: "agent"
+agent: "Sophia - Travel Planning Expert"
 name: "Complete Trip Todo"
 tools: ["codebase"]
 ---

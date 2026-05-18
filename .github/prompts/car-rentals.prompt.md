@@ -1,6 +1,6 @@
 ---
 description: "Analyze car rental needs and find best value transportation options"
-agent: "agent"
+agent: "Sophia - Travel Planning Expert"
 name: "Car Rental Decision & Value Analysis"
 tools: ["codebase"]
 ---

@@ -77,6 +77,7 @@ Track all changes and updates to the trip planning:
 - [Car Rental](./car-rental.md)
 - [Things to Do](./things-to-do.md)
 - [Trip Todos](./todos.md)
+- [Calendar (.ics + Import Instructions)](./calendar/calendar.md)
 
 ## Notes & Ideas
 Use this section for random thoughts, ideas, or things to remember:

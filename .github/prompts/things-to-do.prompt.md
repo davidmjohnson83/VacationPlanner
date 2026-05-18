@@ -1,6 +1,6 @@
 ---
 description: "Find personalized activity and attraction recommendations with local culture and regional experiences"
-agent: "agent"
+agent: "Sophia - Travel Planning Expert"
 name: "Activities & Things to Do Recommendations"
 tools: ["codebase"]
 ---

@@ -1,0 +1,174 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>The Wanderer | Editorial Travel</title>
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,700;1,400&family=Lato:wght@300;400&display=swap" rel="stylesheet">
+    <style>
+        :root {
+            --terracotta: #C05C38;
+            --sand: #F2E8CF; /* Soft, paper-like background */
+            --deep-green: #1B3022;
+            --off-white: #FCFAFA;
+        }
+
+        * { box-sizing: border-box; margin: 0; padding: 0; }
+
+        body {
+            background-color: var(--sand);
+            color: var(--deep-green);
+            font-family: 'Lato', sans-serif;
+            line-height: 1.8;
+        }
+
+        /* Editorial Header */
+        header {
+            padding: 40px 5%;
+            text-align: center;
+            border-bottom: 1px solid rgba(27, 48, 34, 0.1);
+        }
+
+        .mag-title {
+            font-family: 'Playfair Display', serif;
+            font-size: 2.5rem;
+            letter-spacing: 4px;
+            text-transform: uppercase;
+            margin-bottom: 10px;
+        }
+
+        nav a {
+            text-decoration: none;
+            color: var(--deep-green);
+            margin: 0 15px;
+            font-size: 0.9rem;
+            text-transform: uppercase;
+            letter-spacing: 1px;
+        }
+
+        /* Hero Section */
+        .hero {
+            display: flex;
+            align-items: center;
+            padding: 80px 10%;
+            min-height: 70vh;
+        }
+
+        .hero-content {
+            flex: 1;
+            padding-right: 50px;
+        }
+
+        .hero-image {
+            flex: 1;
+            height: 500px;
+            background: var(--deep-green); /* Placeholder for a lush landscape photo */
+            border-radius: 2px;
+            box-shadow: 20px 20px 0px var(--terracotta);
+        }
+
+        h1 {
+            font-family: 'Playfair Display', serif;
+            font-size: 4rem;
+            line-height: 1.1;
+            margin-bottom: 25px;
+        }
+
+        .hero p {
+            font-size: 1.1rem;
+            margin-bottom: 30px;
+            max-width: 450px;
+            font-style: italic;
+        }
+
+        .cta-btn {
+            display: inline-block;
+            background-color: var(--terracotta);
+            color: var(--off-white);
+            padding: 18px 40px;
+            text-decoration: none;
+            font-family: 'Playfair Display', serif;
+            font-weight: bold;
+            transition: opacity 0.3s;
+        }
+
+        .cta-btn:hover {
+            opacity: 0.9;
+        }
+
+        /* Featured Grid */
+        .featured-grid {
+            display: grid;
+            grid-template-columns: repeat(3, 1fr);
+            gap: 40px;
+            padding: 100px 10%;
+            background-color: var(--off-white);
+        }
+
+        .article-card h3 {
+            font-family: 'Playfair Display', serif;
+            font-size: 1.5rem;
+            margin: 20px 0 10px;
+        }
+
+        .category {
+            color: var(--terracotta);
+            text-transform: uppercase;
+            font-size: 0.8rem;
+            font-weight: bold;
+            display: block;
+        }
+
+        @media (max-width: 768px) {
+            .hero { flex-direction: column; text-align: center; padding: 40px 5%; }
+            .hero-content { padding-right: 0; margin-bottom: 40px; }
+            h1 { font-size: 2.5rem; }
+            .featured-grid { grid-template-columns: 1fr; }
+        }
+    </style>
+</head>
+<body>
+
+    <header>
+        <div class="mag-title">The Wanderer</div>
+        <nav>
+            <a href="#">Escapes</a>
+            <a href="#">Culture</a>
+            <a href="#">Slow Living</a>
+            <a href="#">Archive</a>
+        </nav>
+    </header>
+
+    <main>
+        <section class="hero">
+            <div class="hero-content">
+                <span class="category">Issue No. 12</span>
+                <h1>The Hidden Oases of the High Desert</h1>
+                <p>An exploration of stillness, terracotta architecture, and the deep greens of the Atlas Mountains.</p>
+                <a href="#" class="cta-btn">Read the Feature</a>
+            </div>
+            <div class="hero-image">
+                </div>
+        </section>
+
+        <section class="featured-grid">
+            <div class="article-card">
+                <span class="category">Journal</span>
+                <h3>Morning in Marrakech</h3>
+                <p>Finding the perfect shade of clay in the heart of the Medina.</p>
+            </div>
+            <div class="article-card">
+                <span class="category">Eco-Tourism</span>
+                <h3>Pine & Perception</h3>
+                <p>Why deep green is the color of the new sustainable luxury movement.</p>
+            </div>
+            <div class="article-card">
+                <span class="category">Architecture</span>
+                <h3>Sand Structures</h3>
+                <p>The timeless beauty of building with the earth beneath our feet.</p>
+            </div>
+        </section>
+    </main>
+
+</body>
+</html>

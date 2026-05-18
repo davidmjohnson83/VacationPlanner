@@ -1,6 +1,6 @@
 ---
 description: "Add a new todo item to a trip"
-agent: "agent"
+agent: "Sophia - Travel Planning Expert"
 name: "Add Trip Todo"
 tools: ["codebase"]
 ---
