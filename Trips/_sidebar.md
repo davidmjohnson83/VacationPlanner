@@ -48,3 +48,16 @@
 - [🎯 Things To Do](richmond-2026-06/things-to-do.md)
 - [📅 Events](richmond-2026-06/events.md)
 - [✅ Todos](richmond-2026-06/todos.md)
+
+---
+
+**🧀 Wisconsin Road Trip — 2026**
+
+- [Trip Summary](wisconsin-2026/summary.md)
+- [🚗 Driving / Route](wisconsin-2026/flights.md)
+- [🏨 Stays](wisconsin-2026/stays.md)
+- [🍽️ Food & Drinks](wisconsin-2026/food-drinks.md)
+- [🚗 Car Rental](wisconsin-2026/car-rental.md)
+- [🎯 Things To Do](wisconsin-2026/things-to-do.md)
+- [📅 Events](wisconsin-2026/events.md)
+- [✅ Todos](wisconsin-2026/todos.md)
