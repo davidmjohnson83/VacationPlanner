@@ -61,3 +61,17 @@
 - [🎯 Things To Do](wisconsin-2026/things-to-do.md)
 - [📅 Events](wisconsin-2026/events.md)
 - [✅ Todos](wisconsin-2026/todos.md)
+
+---
+
+**🐘 Thailand — Bangkok & Phuket — March 2027**
+- [Trip Summary](thailand-2027-03/summary.md)
+- [✈️ Flights](thailand-2027-03/flights.md)
+- [🏨 Stays](thailand-2027-03/stays.md)
+- [🍽️ Food & Drinks](thailand-2027-03/food-drinks.md)
+- [🚗 Transportation](thailand-2027-03/car-rental.md)
+- [🎯 Things To Do](thailand-2027-03/things-to-do.md)
+- [📅 Events](thailand-2027-03/events.md)
+- [✅ Todos](thailand-2027-03/todos.md)
+- [💡 Tips & Need to Know](thailand-2027-03/tips.md)
+- [🐘 Chiang Mai Extension](thailand-2027-03/chiang-mai.md)
