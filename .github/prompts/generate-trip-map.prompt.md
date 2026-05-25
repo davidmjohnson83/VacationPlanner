@@ -30,9 +30,19 @@ For every venue, accommodation, activity, or waypoint found in the files above, 
 
 - **Name** — as it appears in the file, including any emoji or rating stars
 - **Address** — full street address if available; fall back to city/neighborhood
-- **Coordinates** — look up via the Google Maps links already in the files (the `?q=` parameter encodes the address); geocode if needed
+- **Coordinates** — **use the Google Maps MCP server to geocode every address** (see Step 2a below); do not guess or invent coordinates
 - **Category** — assign to one of the layers below
 - **Notes** — booking status, cost, tip, allergy notes, reservation requirement, etc.
+
+#### Step 2a – Geocode All Pins via Google Maps MCP
+
+Before writing any KML, verify every pin's coordinates using the `maps_geocode` tool from the Google Maps MCP server:
+
+1. **Call `maps_geocode`** for every physical location with its full address (name + street + city + state/country)
+2. **Use the returned `lat`/`lng`** values as the authoritative coordinates in the KML — never use coordinates from the `?q=` URL parameter alone
+3. **If geocoding fails or returns an unexpected location** (e.g., wrong city), try `maps_search_places` with the venue name and city as a fallback
+4. **Log any pins that could not be confidently geocoded** and note them in the trip log entry so the user can verify manually
+5. Do not fabricate coordinates — if a location cannot be verified, omit it from the KML and flag it to the user
 
 ### Step 3 – Organize Into Layers
 
@@ -108,6 +118,8 @@ Before finishing, verify:
 - [ ] BOOKED accommodations have ✅ in the name
 - [ ] Birthday/special dinner has ⭐ star pin and shellfish/allergy note in description
 - [ ] All descriptions include website link + Google Maps link
+- [ ] **Every pin's coordinates were verified via the Google Maps MCP `maps_geocode` or `maps_search_places` tool** — no guessed or invented coordinates
+- [ ] Any pins that could not be geocoded are flagged to the user
 - [ ] KML is valid (no unclosed tags, every CDATA block uses `<![CDATA[` not `<![CTML[` or any other typo)
 - [ ] summary.md Quick Links updated
 - [ ] summary.md trip log entry added
