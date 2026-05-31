@@ -31,6 +31,7 @@
 - [🎯 Things To Do](chicago-2026-05/things-to-do.md)
 - [📅 Events](chicago-2026-05/events.md)
 - [✅ Todos](chicago-2026-05/todos.md)
+- [📝 Retrospective](chicago-2026-05/retrospective.md)
 
 ---
 
