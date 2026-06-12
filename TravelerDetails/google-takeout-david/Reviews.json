@@ -1,0 +1,4267 @@
+{
+  "type": "FeatureCollection",
+  "features": [
+    {
+      "geometry": {
+        "coordinates": [
+          0,
+          0
+        ],
+        "type": "Point"
+      },
+      "properties": {
+        "date": "2026-04-18T21:21:59.462268Z",
+        "five_star_rating_published": 1,
+        "google_maps_url": "https://www.google.com/maps/place//data=!4m2!3m1!1s0x0:0x5aa193737c322fce",
+        "review_text_published": "Walked up to Eggroll Queen, saw the price, and walked right back out. Nearly $7 for a single egg roll? Hard pass. Didn’t even try it because there’s no way it’s worth that price. I’ll just stick to grabbing a couple egg rolls with my regular takeout instead.",
+        "Comment": "No location information is available for this review"
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          -98.7320496,
+          30.2239147
+        ],
+        "type": "Point"
+      },
+      "properties": {
+        "date": "2026-04-12T02:51:20.672234Z",
+        "five_star_rating_published": 5,
+        "google_maps_url": "https://www.google.com/maps/place//data=!4m2!3m1!1s0x0:0x81ce49076c0f673f",
+        "location": {
+          "address": "9996 US-290, Fredericksburg, TX 78624, United States",
+          "country_code": "US",
+          "name": "Messina Hof Hill Country Winery"
+        },
+        "questions": [
+          {
+            "question": "Trip type",
+            "selected_option": "Vacation"
+          },
+          {
+            "question": "Travel group",
+            "selected_option": "Couple"
+          },
+          {
+            "question": "Service",
+            "rating": 5
+          }
+        ],
+        "review_text_published": "We had a great experience at Messina Hof Winery.\n\nRight away, the wine steward with vibrant red hair was incredibly friendly and welcoming. She brought such a fun, energetic vibe that really elevated the whole experience. They were also open later than a lot of the other wineries in the area, which made it an easy stop for us. We ended up sharing a flight and, just from chatting, she surprised us with a couple of extra tastings, which was a really nice touch. She also recommended trying their homemade fudge and even offered us a sample. It was delicious and definitely worth it.\n\nOverall, good wine, great people, and a relaxed, welcoming atmosphere. Definitely worth a stop."
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          -98.4806628,
+          29.4425203
+        ],
+        "type": "Point"
+      },
+      "properties": {
+        "date": "2026-04-11T21:44:45.555242Z",
+        "five_star_rating_published": 5,
+        "google_maps_url": "https://www.google.com/maps/place//data=!4m2!3m1!1s0x0:0x82bf51841eb8d2ce",
+        "location": {
+          "address": "136 E Grayson St Suite 120, San Antonio, TX 78215, United States",
+          "country_code": "US",
+          "name": "Southerleigh Fine Food & Brewery"
+        },
+        "questions": [
+          {
+            "question": "Meal type",
+            "selected_option": "Other"
+          },
+          {
+            "question": "Food",
+            "rating": 5
+          },
+          {
+            "question": "Service",
+            "rating": 5
+          },
+          {
+            "question": "Atmosphere",
+            "rating": 5
+          }
+        ],
+        "review_text_published": "We stopped in for cocktails and every single one was handcrafted and seriously delicious. I had the Maize & Monkey and the Blueprint, and my wife ordered The Darling and a Salty Dog. All of them were really good.\nWe didn’t try much food, just the deviled eggs, but even those were great, especially with the bacon marmalade.\nIt’s a little on the pricey side, but definitely worth it."
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          -98.4793656,
+          29.4422257
+        ],
+        "type": "Point"
+      },
+      "properties": {
+        "date": "2026-04-11T21:44:05.549263Z",
+        "five_star_rating_published": 0,
+        "google_maps_url": "https://www.google.com/maps/place//data=!4m2!3m1!1s0x0:0x6cc8f00390cd7d87",
+        "location": {
+          "address": "303 Pearl Pkwy, San Antonio, TX 78215, United States",
+          "country_code": "US",
+          "name": "Pearl"
+        }
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          -98.4886760,
+          29.4163523
+        ],
+        "type": "Point"
+      },
+      "properties": {
+        "date": "2026-04-11T21:43:48.814352Z",
+        "five_star_rating_published": 0,
+        "google_maps_url": "https://www.google.com/maps/place//data=!4m2!3m1!1s0x0:0x778862d65d9b4b60",
+        "location": {
+          "address": "732 S Alamo St, San Antonio, TX 78205, United States",
+          "country_code": "US",
+          "name": "Taqueria Los Cuates"
+        }
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          -98.5712273,
+          30.2435027
+        ],
+        "type": "Point"
+      },
+      "properties": {
+        "date": "2026-04-11T21:39:56.403351Z",
+        "five_star_rating_published": 2,
+        "google_maps_url": "https://www.google.com/maps/place//data=!4m2!3m1!1s0x0:0x73bee6e99723283f",
+        "location": {
+          "address": "10352 US-290, Hye, TX 78635, United States",
+          "country_code": "US",
+          "name": "William Chris Vineyards"
+        },
+        "review_text_published": "We visited William Chris Vineyards and the property itself is absolutely beautiful. There are multiple buildings spread out across the grounds, including a tasting room and bar, which makes it feel like a really unique and scenic place to spend some time.\n\nUnfortunately, the experience didn’t match the setting. We arrived about an hour before closing and it honestly felt like we were an inconvenience. One of the staff at a pavilion was kind enough to offer a complimentary welcome tasting, but mentioned the tasting room was already closed, so that wasn’t an option.\n\nShe then walked us, along with another group, over to an outdoor seating area by the bar. The bartender proceeded to take great care of that group, bringing menus, water, answering questions, taking their order, and serving drinks, while completely ignoring us and another table nearby. After waiting without any acknowledgment, we ended up just getting up and leaving.\n\nOverall, the grounds are gorgeous and have a lot of potential, but the service felt a bit inattentive and honestly a little snooty, which really took away from the experience."
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          -97.1295999,
+          31.5551583
+        ],
+        "type": "Point"
+      },
+      "properties": {
+        "date": "2026-04-11T21:39:00.821634Z",
+        "five_star_rating_published": 2,
+        "google_maps_url": "https://www.google.com/maps/place//data=!4m2!3m1!1s0x0:0xa5e80cea97cc5157",
+        "location": {
+          "address": "300 S 5th St, Waco, TX 76701, United States",
+          "country_code": "US",
+          "name": "Dr Pepper Museum"
+        },
+        "questions": [
+          {
+            "question": "Visited on",
+            "selected_option": "Weekday"
+          },
+          {
+            "question": "Wait time",
+            "selected_option": "No wait"
+          }
+        ],
+        "review_text_published": "We visited the Dr Pepper Museum and overall it wasn’t really worth it.\nIt’s mostly a lot of reading and some memorabilia, which might be interesting if you’re really into the history, but it didn’t feel very engaging. At the end, you do get a couple glasses of “free” Dr Pepper, with the option to pay extra to upgrade to a float.\nAll in all, it’s okay, but not worth the price of admission."
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          -98.1194274,
+          30.2059046
+        ],
+        "type": "Point"
+      },
+      "properties": {
+        "date": "2026-04-11T21:19:02.703175Z",
+        "five_star_rating_published": 4,
+        "google_maps_url": "https://www.google.com/maps/place//data=!4m2!3m1!1s0x0:0x7021d0f7ec98737b",
+        "location": {
+          "address": "5330 Bell Springs Rd, Dripping Springs, TX 78620, United States",
+          "name": "Dripping Springs Distilling - Small Batch Vodka - Savor It"
+        },
+        "review_text_published": "We stopped by Dripping Springs Distilling and it was packed. There were a lot of kids running around playing bean bags, so it felt more like a lively hangout spot than a traditional distillery experience.\n\nThe drinks weren’t bad, but they didn’t really feel like true craft cocktails. That said, it’s definitely a fun place if you’re going with a group and just want somewhere casual to hang out and spend some time."
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          -97.7138705,
+          30.2629831
+        ],
+        "type": "Point"
+      },
+      "properties": {
+        "date": "2026-04-11T21:15:38.693818Z",
+        "five_star_rating_published": 3,
+        "google_maps_url": "https://www.google.com/maps/place//data=!4m2!3m1!1s0x0:0x6f69e99ff00704d5",
+        "location": {
+          "address": "2505 Webberville Rd, Austin, TX 78702, United States",
+          "country_code": "US",
+          "name": "Veracruz All Natural"
+        },
+        "questions": [
+          {
+            "question": "Meal type",
+            "selected_option": "Breakfast"
+          },
+          {
+            "question": "Price per person",
+            "selected_option": "$1–10"
+          },
+          {
+            "question": "Food",
+            "rating": 3
+          },
+          {
+            "question": "Service",
+            "rating": 3
+          },
+          {
+            "question": "Atmosphere",
+            "rating": 4
+          },
+          {
+            "question": "Wait time",
+            "selected_option": "No wait"
+          }
+        ],
+        "review_text_published": "The breakfast tacos were just okay and honestly not worth the hype, but still good. They were pretty lacking in seasoning, so we had to rely on the hot sauce to give them some flavor.\nOne tip, order ahead in their app. The wait was around 20 minutes when we got there, so it’ll save you some time."
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          -97.7480244,
+          30.2533154
+        ],
+        "type": "Point"
+      },
+      "properties": {
+        "date": "2026-04-11T21:10:48.740622Z",
+        "five_star_rating_published": 4,
+        "google_maps_url": "https://www.google.com/maps/place//data=!4m2!3m1!1s0x0:0xc9f3e7f84a08d2dc",
+        "location": {
+          "address": "1011 S Congress Ave Bldg 2 Suite 180, Austin, TX 78704, United States",
+          "country_code": "US",
+          "name": "Aba Austin"
+        },
+        "questions": [
+          {
+            "question": "Meal type",
+            "selected_option": "Dinner"
+          },
+          {
+            "question": "Food",
+            "rating": 5
+          },
+          {
+            "question": "Service",
+            "rating": 3
+          },
+          {
+            "question": "Atmosphere",
+            "rating": 5
+          },
+          {
+            "question": "Group size",
+            "selected_options": [
+              "2 people"
+            ]
+          },
+          {
+            "question": "Seating type",
+            "selected_options": [
+              "Indoor dining area"
+            ]
+          }
+        ],
+        "review_text_published": "We went to Aba for my wife’s birthday dinner and had a bit of a mixed experience.\n\nI had noted in the reservation that it was her birthday, and the host even acknowledged it when we arrived. It was just the two of us, but we were seated right next to the busy, noisy host stand at a small two-top. If you’ve sat at those tables before, you know how tight they can be. There’s barely enough room for drinks, plates, menus, and everything else, which took away from what should’ve felt like a more special evening.\n\nGiven the occasion, it would’ve been nice to be seated somewhere a little more intimate or celebratory. They also didn’t offer a complimentary dessert or any small gesture to recognize her birthday, which felt like a missed opportunity.\n\nThat said, the food was really good and the overall atmosphere of the restaurant is beautiful. I’d still recommend it, but I do think the service could’ve been a bit more thoughtful, especially for a special occasion."
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          -98.4860340,
+          29.4229737
+        ],
+        "type": "Point"
+      },
+      "properties": {
+        "date": "2026-04-11T20:54:07.506821Z",
+        "five_star_rating_published": 3,
+        "google_maps_url": "https://www.google.com/maps/place//data=!4m2!3m1!1s0x0:0xa2c6d9687aae23c8",
+        "location": {
+          "address": "San Antonio, TX 78205, United States",
+          "country_code": "US",
+          "name": "San Antonio River Walk"
+        },
+        "review_text_published": "Morning but chain restaurants and a didn't mall. Yeah I'm the river. Not really any cute ships to go into, no mom and pop restaurants. Just a busy tourist walk."
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          -98.4886760,
+          29.4163523
+        ],
+        "type": "Point"
+      },
+      "properties": {
+        "date": "2026-04-11T20:51:48.170092Z",
+        "five_star_rating_published": 5,
+        "google_maps_url": "https://www.google.com/maps/place//data=!4m2!3m1!1s0x0:0x778862d65d9b4b60",
+        "location": {
+          "address": "732 S Alamo St, San Antonio, TX 78205, United States",
+          "country_code": "US",
+          "name": "Taqueria Los Cuates"
+        },
+        "questions": [
+          {
+            "question": "Meal type",
+            "selected_option": "Dinner"
+          },
+          {
+            "question": "Food",
+            "rating": 4
+          },
+          {
+            "question": "Service",
+            "rating": 5
+          },
+          {
+            "question": "Atmosphere",
+            "rating": 4
+          }
+        ],
+        "review_text_published": "One of the employees was super nice as we walked by so in our way back from the river walk we decided to stop in for something much more local then you'll get in the river walk. The al pastor tacos were really good and paired nicely with a beer. Will definitely stop back in next time I'm in town."
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          -96.7900636,
+          32.7775406
+        ],
+        "type": "Point"
+      },
+      "properties": {
+        "date": "2026-04-11T20:48:08.323102Z",
+        "five_star_rating_published": 3,
+        "google_maps_url": "https://www.google.com/maps/place//data=!4m2!3m1!1s0x0:0xbcf9f72cfca3498a",
+        "location": {
+          "address": "920 S Harwood St, Dallas, TX 75201, United States",
+          "country_code": "US",
+          "name": "Dallas Farmers Market"
+        },
+        "review_text_published": "Fun to we and check out but it's a pit stop. Wasn't anything I wanted to buy or eat."
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          -97.3285742,
+          31.1360728
+        ],
+        "type": "Point"
+      },
+      "properties": {
+        "date": "2026-04-11T20:46:54.166360Z",
+        "five_star_rating_published": 2,
+        "google_maps_url": "https://www.google.com/maps/place//data=!4m2!3m1!1s0x0:0xf24fda15f88bbe46",
+        "location": {
+          "address": "4155 N General Bruce Dr, Temple, TX 76501, United States",
+          "country_code": "US",
+          "name": "Buc-ee's"
+        },
+        "review_text_published": "We’ve stopped at Buc-ee's plenty of times and usually leave happy, so this was honestly surprising.\nMy wife and I both grabbed the pulled pork sandwiches. She took one bite and immediately pulled it away, opened it up, and it was basically one solid chunk of fat. Not mixed in, not marbled, just a thick, rubbery slab sitting in the middle of the sandwich. The kind of bite you don’t even want to chew. She was done after that and honestly looked a little green the rest of the day.\nI gave her mine thinking maybe hers was a fluke. It wasn’t much better. Mine was soft, mushy, and packed with fatty pieces that made every bite feel off.\nI brought her sandwich back up to the counter. The cashier called a manager, and I stood there holding this open sandwich while people came and went. After about 10 minutes, a manager came over, glanced at it, and then called for the deli manager. Another wait. Eventually he came over, looked at it, and disappeared again before finally bringing out a replacement.\nAll in, it was about 15 to 20 minutes standing there with a sandwich I didn’t even want to look at anymore. No refund, no real apology, just a replacement after the fact.\nWe’ll still probably stop at other locations, but this one completely missed the mark."
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          -97.4544520,
+          32.7229568
+        ],
+        "type": "Point"
+      },
+      "properties": {
+        "date": "2026-04-01T14:00:59.060289Z",
+        "five_star_rating_published": 4,
+        "google_maps_url": "https://www.google.com/maps/place//data=!4m2!3m1!1s0x0:0x91ac29116a0bb331",
+        "location": {
+          "address": "7933 Camp Bowie W Blvd, Benbrook, TX 76116, United States",
+          "country_code": "US",
+          "name": "Tom’s Donuts"
+        },
+        "questions": [
+          {
+            "question": "Meal type",
+            "selected_option": "Breakfast"
+          },
+          {
+            "question": "Food",
+            "rating": 4
+          },
+          {
+            "question": "Service",
+            "rating": 5
+          },
+          {
+            "question": "Atmosphere",
+            "rating": 4
+          },
+          {
+            "question": "Recommended dishes",
+            "selected_options": [
+              "Doughnut",
+              "Donut Holes"
+            ]
+          },
+          {
+            "question": "Noise level",
+            "selected_option": "Very quiet"
+          },
+          {
+            "question": "Group size",
+            "selected_options": [
+              "2 people"
+            ]
+          }
+        ],
+        "review_text_published": "This is a really good home town bakery. The donuts are the classic kind you find in a small town and they're good. The owners and employees are sure nice and friendly."
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          -93.2997589,
+          44.6467971
+        ],
+        "type": "Point"
+      },
+      "properties": {
+        "date": "2026-01-05T23:28:34.650854Z",
+        "five_star_rating_published": 1,
+        "google_maps_url": "https://www.google.com/maps/place//data=!4m2!3m1!1s0x0:0x5958a0407807f6e1",
+        "location": {
+          "address": "20851 Keokuk Ave, Lakeville, MN 55044, United States",
+          "country_code": "US",
+          "name": "Lakeville Inn"
+        },
+        "questions": [
+          {
+            "question": "Trip type",
+            "selected_option": "Business"
+          },
+          {
+            "question": "Rooms",
+            "rating": 1
+          },
+          {
+            "question": "Service",
+            "rating": 1
+          },
+          {
+            "question": "Location",
+            "rating": 1
+          }
+        ],
+        "review_text_published": "I've been staying in Hampton Inn's for many years. After them cancelling reservations on I.C.E. and DHS officials I won't be making any reservations with them again."
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          -90.0089437,
+          30.0098751
+        ],
+        "type": "Point"
+      },
+      "properties": {
+        "date": "2025-11-03T15:55:47.847618Z",
+        "five_star_rating_published": 1,
+        "google_maps_url": "https://www.google.com/maps/place//data=!4m2!3m1!1s0x0:0xecf11438a15bc9a6",
+        "location": {
+          "address": "6759 Old Gentilly Rd, New Orleans, LA 70126, United States",
+          "name": "Zabala construction"
+        },
+        "questions": [
+          {
+            "question": "Services",
+            "selected_options": [
+              "Roof repair"
+            ]
+          }
+        ],
+        "review_text_published": "Horrible, I wouldn't go with them!"
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          -93.1610631,
+          44.4548707
+        ],
+        "type": "Point"
+      },
+      "properties": {
+        "date": "2025-09-25T00:32:37.522627Z",
+        "five_star_rating_published": 4,
+        "google_maps_url": "https://www.google.com/maps/place//data=!4m2!3m1!1s0x0:0xf2d32ca005c39a54",
+        "location": {
+          "address": "115 5th St W, Northfield, MN 55057, United States",
+          "name": "Loon Liquors Distillery & Pizzeria"
+        },
+        "review_text_published": "We were super excited about the new location but so far disappointed. We love the new location and that they have food. The hours on Google said on Wednesday they were open from 4-5pm but we went there anyways and they were open. Their website said for the latest hours click here and it just takes you to Google and it has the wrong hours. The drinks were ok, got the bramble and lemon drop. The ordering process sucked though. Stand in line, don't see a menu till you're at the cash register, then people spend 5 min looking at the menu. Table service and bringing the drinks to you would be much better. Hopefully they figure out the new location kinks."
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          -93.9758609,
+          46.4796777
+        ],
+        "type": "Point"
+      },
+      "properties": {
+        "date": "2025-09-13T20:45:01.715737Z",
+        "five_star_rating_published": 3,
+        "google_maps_url": "https://www.google.com/maps/place//data=!4m2!3m1!1s0x0:0xcc484de27afef164",
+        "location": {
+          "address": "208 Curtis Ave, Ironton, MN 56455, United States",
+          "country_code": "US",
+          "name": "Hudson Smokehouse"
+        },
+        "questions": [
+          {
+            "question": "Price per person",
+            "selected_option": "$50–100"
+          },
+          {
+            "question": "Food",
+            "rating": 2
+          },
+          {
+            "question": "Service",
+            "rating": 4
+          },
+          {
+            "question": "Atmosphere",
+            "rating": 4
+          },
+          {
+            "question": "Noise level",
+            "selected_option": "Moderate noise"
+          },
+          {
+            "question": "Wait time",
+            "selected_option": "No wait"
+          }
+        ],
+        "review_text_published": "The brisket was a hodgepodge of pieces, only 1 clean slice but the others were mush. The pulled pork was dry and tasted like turkey. The au gratin potatoes were to salty but had a nice smoke flavor. The Mac and cheese was dry, definitely needed more moisture and some Lowery's seasoning. The baked beans had a nice smoke flavor but to much smoke and no meat (put a little pulled pork and brisket in there). The coleslaw lacked any flavor, add a little celery seed and seasoning. Overall the service was nice as well as the atmosphere, just need some polish on the food. Also include a free cornbread muffin would be nice."
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          -93.4500078,
+          45.0978077
+        ],
+        "type": "Point"
+      },
+      "properties": {
+        "date": "2025-09-13T15:50:14.459830Z",
+        "five_star_rating_published": 3,
+        "google_maps_url": "https://www.google.com/maps/place//data=!4m2!3m1!1s0x0:0x13d539491d034509",
+        "location": {
+          "address": "7855 Elm Creek Blvd N, Maple Grove, MN 55369, United States",
+          "country_code": "US",
+          "name": "Paris Baguette"
+        },
+        "questions": [
+          {
+            "question": "Order type",
+            "selected_option": "Dine in"
+          },
+          {
+            "question": "Meal type",
+            "selected_option": "Breakfast"
+          },
+          {
+            "question": "Price per person",
+            "selected_option": "$10–20"
+          },
+          {
+            "question": "Food",
+            "rating": 3
+          },
+          {
+            "question": "Service",
+            "rating": 4
+          },
+          {
+            "question": "Atmosphere",
+            "rating": 4
+          },
+          {
+            "question": "Group size",
+            "selected_options": [
+              "2 people"
+            ]
+          }
+        ],
+        "review_text_published": "Way over priced. Add a first time customer the tray service style can be confusing. Everything was fully stocked and clean. The croissant donut was cold. The chocolate filled donut was just ok. Our main issue was the price. We've had WAY WAY better donuts in Nashville for $5 but $13 for 2 donuts here, not worth it."
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          -93.0531140,
+          45.0495590
+        ],
+        "type": "Point"
+      },
+      "properties": {
+        "date": "2025-07-20T16:01:09.923584Z",
+        "five_star_rating_published": 4,
+        "google_maps_url": "https://www.google.com/maps/place//data=!4m2!3m1!1s0x0:0x416327811427c93c",
+        "location": {
+          "address": "1132 County Rd E E, Vadnais Heights, MN 55110, United States",
+          "country_code": "US",
+          "name": "Jimmy's Food & Drink"
+        }
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          -92.5492651,
+          44.5633574
+        ],
+        "type": "Point"
+      },
+      "properties": {
+        "date": "2025-07-20T16:00:40.904666Z",
+        "five_star_rating_published": 4,
+        "google_maps_url": "https://www.google.com/maps/place//data=!4m2!3m1!1s0x0:0xfd5c92f7ebbd6da4",
+        "location": {
+          "address": "1530 Old W Main St, Red Wing, MN 55066, United States",
+          "country_code": "US",
+          "name": "Kelly's Tap House Bar and Grill"
+        },
+        "questions": [
+          {
+            "question": "Meal type",
+            "selected_option": "Lunch"
+          },
+          {
+            "question": "Price per person",
+            "selected_option": "$20–30"
+          },
+          {
+            "question": "Food",
+            "rating": 3
+          },
+          {
+            "question": "Service",
+            "rating": 4
+          },
+          {
+            "question": "Atmosphere",
+            "rating": 4
+          },
+          {
+            "question": "Group size",
+            "selected_options": [
+              "3-4 people"
+            ]
+          },
+          {
+            "question": "Wait time",
+            "selected_option": "No wait"
+          }
+        ],
+        "review_text_published": "Good service, good food, 61 different tap to select from, and a great outdoor patio. Everyone enjoyed eating and getting a drink!\n\nUpdate: 07/19/25\nMy fries were cold and I heard other tables say the same. The onion rings were cold as well, salty and ok to oily. Seemed like the beans were changed as well. This visit had hamburger, other times had brisket."
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          8.5617153,
+          50.0478651
+        ],
+        "type": "Point"
+      },
+      "properties": {
+        "date": "2025-06-12T22:11:41.968309Z",
+        "five_star_rating_published": 1,
+        "google_maps_url": "https://www.google.com/maps/place//data=!4m2!3m1!1s0x0:0x79f9ec3aeb70f703",
+        "location": {
+          "address": "Flughafen Frankfurt Terminal, Hugo-Eckener-Ring 1, 60549 Frankfurt am Main, Germany",
+          "country_code": "DE",
+          "name": "Avis"
+        },
+        "review_text_published": "My wife and I recently traveled to Germany and had the misfortune of renting a car from Avis at the Frankfurt Airport. After an exhausting international flight, we went to pick up our rental car. The employee assured us there was no need to inspect the vehicle and told us to just take the keys and go. Trusting a reputable company, we did exactly that.\n\nBig mistake.\n\nAfter dropping the car off at the end of our trip, we returned home only to find an almost $500 charge on our credit card. No explanation, no prior notice. After repeatedly calling (and being ignored), someone finally answered and informed us there was a “dent on the driver’s side door.”\n\nLet me be absolutely clear: I was the only driver and am obsessively careful when opening car doors. Any damage was already there when I picked up the car. This was nothing more than a blatant scam to squeeze extra money from tourists who can’t easily fight back.\n\nAvis provided zero documentation at pick-up, no inspection, and now they’re sticking us with an absurd charge for damage we didn’t cause. To make matters worse, their customer service has been appalling—rude, unhelpful, and unwilling to make anything right.\n\nI will never rent from Avis again, and I urge anyone reading this to avoid them at all costs, especially at Frankfurt Airport. They are running a dishonest business preying on travelers. Don’t fall for it like we did.\n\nStay away from Avis. Total scam. Worst rental experience of our lives."
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          -93.6272194,
+          44.6724340
+        ],
+        "type": "Point"
+      },
+      "properties": {
+        "date": "2025-06-11T20:23:26.279303Z",
+        "five_star_rating_published": 5,
+        "google_maps_url": "https://www.google.com/maps/place//data=!4m2!3m1!1s0x0:0x81cf597de4a935ed",
+        "location": {
+          "address": "512 Broadway St N, Jordan, MN 55352, United States",
+          "country_code": "US",
+          "name": "Fertimix"
+        },
+        "review_text_published": "Always super friendly and helpful. I love their 4 step program for my home. Way better than the big box stores."
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          -93.5366172,
+          44.8606515
+        ],
+        "type": "Point"
+      },
+      "properties": {
+        "date": "2025-06-07T16:12:16.417432Z",
+        "five_star_rating_published": 2,
+        "google_maps_url": "https://www.google.com/maps/place//data=!4m2!3m1!1s0x0:0x7f3bad14ee1349d2",
+        "location": {
+          "address": "600 Market St Ste 160, Chanhassen, MN 55317, United States",
+          "country_code": "US",
+          "name": "Med Box Grill"
+        },
+        "questions": [
+          {
+            "question": "Service",
+            "rating": 1
+          }
+        ],
+        "review_text_published": "Went there at 11:10 on Saturday and they had a sign that said closed but they're hours say they open at 11. Door was unlocked but there wasn't anyone there."
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          -90.0702423,
+          29.9544535
+        ],
+        "type": "Point"
+      },
+      "properties": {
+        "date": "2025-05-20T01:58:44.433682Z",
+        "five_star_rating_published": 4,
+        "google_maps_url": "https://www.google.com/maps/place//data=!4m2!3m1!1s0x0:0x25415133f5c2cf2a",
+        "location": {
+          "address": "827 Canal St, New Orleans, LA 70112, United States",
+          "country_code": "US",
+          "name": "zesty creole"
+        },
+        "questions": [
+          {
+            "question": "Meal type",
+            "selected_option": "Lunch"
+          },
+          {
+            "question": "Price per person",
+            "selected_option": "$20–30"
+          },
+          {
+            "question": "Food",
+            "rating": 4
+          },
+          {
+            "question": "Service",
+            "rating": 4
+          },
+          {
+            "question": "Atmosphere",
+            "rating": 4
+          },
+          {
+            "question": "Noise level",
+            "selected_option": "Moderate noise"
+          }
+        ],
+        "review_text_published": "Busy place. Friendly host sits outside and uses sign language to see if there's a table available. Got the shrimp poboy and it was good with seasoned fries."
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          -90.0995463,
+          29.9210569
+        ],
+        "type": "Point"
+      },
+      "properties": {
+        "date": "2025-05-20T01:55:19.601008Z",
+        "five_star_rating_published": 4,
+        "google_maps_url": "https://www.google.com/maps/place//data=!4m2!3m1!1s0x0:0x2061081b002794cd",
+        "location": {
+          "address": "4213 Magazine St, New Orleans, LA 70115, United States",
+          "country_code": "US",
+          "name": "Shaya"
+        },
+        "questions": [
+          {
+            "question": "Meal type",
+            "selected_option": "Dinner"
+          },
+          {
+            "question": "Price per person",
+            "selected_option": "$50–100"
+          },
+          {
+            "question": "Food",
+            "rating": 4
+          },
+          {
+            "question": "Service",
+            "rating": 4
+          },
+          {
+            "question": "Atmosphere",
+            "rating": 5
+          },
+          {
+            "question": "Noise level",
+            "selected_option": "Moderate noise"
+          },
+          {
+            "question": "Group size",
+            "selected_options": [
+              "2 people",
+              "3-4 people"
+            ]
+          },
+          {
+            "question": "Recommendation for vegetarians",
+            "selected_option": "Highly recommend"
+          },
+          {
+            "question": "Vegetarian offerings",
+            "selected_options": [
+              "Large vegetarian selection"
+            ]
+          },
+          {
+            "question": "Dietary restrictions",
+            "text_answer": "They had a lot of non shellfish dishes for people that are allergic in a shellfish focused city."
+          },
+          {
+            "question": "Parking space",
+            "selected_option": "Difficult to find parking"
+          },
+          {
+            "question": "Can you share more about these topics?",
+            "selected_options": [
+              "Vegetarian options",
+              "Dietary restrictions",
+              "Parking"
+            ]
+          }
+        ],
+        "review_text_published": "Shaya is a trendy, upscale casual spot that definitely lives up to the buzz. If you're planning to eat here, make sure to snag a reservation in advance—they can be tough to get. The food exceeded my expectations. We had the cauliflower hummus, baba ganoush, falafel, and the hanger steak with potatoes. Everything was flavorful and beautifully presented. I asked for the steak medium rare, but it came out more on the rare side—just a bit undercooked for my taste.\n\nThe cocktail I had was excellent, and I appreciated that the server checked in about allergies at the start of the meal. That said, the service tapered off toward the end. The server stopped checking in, and we nearly had to flag someone down just to get the check.\n\nOverall, a great experience and amazing food—I’d give it 5 stars if the service had been more consistent."
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          -90.0886306,
+          29.9230177
+        ],
+        "type": "Point"
+      },
+      "properties": {
+        "date": "2025-05-20T01:39:29.736010Z",
+        "five_star_rating_published": 3,
+        "google_maps_url": "https://www.google.com/maps/place//data=!4m2!3m1!1s0x0:0xa51f525a70f78c0e",
+        "location": {
+          "address": "3340 Magazine St, New Orleans, LA 70115, United States",
+          "country_code": "US",
+          "name": "Boil Seafood House"
+        },
+        "questions": [
+          {
+            "question": "Meal type",
+            "selected_option": "Dinner"
+          },
+          {
+            "question": "Price per person",
+            "selected_option": "$30–50"
+          },
+          {
+            "question": "Food",
+            "rating": 4
+          },
+          {
+            "question": "Service",
+            "rating": 2
+          },
+          {
+            "question": "Atmosphere",
+            "rating": 3
+          }
+        ],
+        "review_text_published": "We tried Boil Seafood House and the food itself was delicious. I ordered the Cajun Classic (headless) with the house flavor, and it hit the spot—great seasoning and flavor overall. However, the sides were inconsistent: the potatoes were slightly undercooked, and the corn was overcooked and mushy.\n\nWhat really soured the experience was the service. It was incredibly slow, and our main server was mostly absent—another staff member ended up stepping in to help us. On top of that, there’s a built-in 18% gratuity fee automatically added to the bill. I’m personally not a fan of mandatory tips, especially when the service doesn’t match the charge. For that reason, I won’t be returning."
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          -90.0765521,
+          29.9296154
+        ],
+        "type": "Point"
+      },
+      "properties": {
+        "date": "2025-05-20T01:32:01.467571Z",
+        "five_star_rating_published": 2,
+        "google_maps_url": "https://www.google.com/maps/place//data=!4m2!3m1!1s0x0:0xbb08b2777c9ee1e3",
+        "location": {
+          "address": "2140 Magazine St, New Orleans, LA 70130, United States",
+          "country_code": "US",
+          "name": "PJ's Coffee"
+        },
+        "questions": [
+          {
+            "question": "Order type",
+            "selected_option": "Dine in"
+          },
+          {
+            "question": "Meal type",
+            "selected_option": "Breakfast"
+          },
+          {
+            "question": "Price per person",
+            "selected_option": "$1–10"
+          },
+          {
+            "question": "Food",
+            "rating": 2
+          },
+          {
+            "question": "Service",
+            "rating": 4
+          },
+          {
+            "question": "Atmosphere",
+            "rating": 3
+          }
+        ],
+        "review_text_published": "Stopped into PJ’s for a quick coffee and snack. The staff was friendly and the shop itself was clean and comfortable—definitely a nice place to sit and relax for a bit. Unfortunately, the food and coffee didn’t impress. The coffee tasted pretty similar to Dunkin’ but came with a higher price tag. I also tried a beignet, which was raw in the middle—not what you want when you’re in New Orleans and expecting something great.\n\nOverall, it’s a decent spot to sit and chill, but not somewhere I’d go out of my way for."
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          -90.0771601,
+          29.9294801
+        ],
+        "type": "Point"
+      },
+      "properties": {
+        "date": "2025-05-20T01:28:43.427075Z",
+        "five_star_rating_published": 2,
+        "google_maps_url": "https://www.google.com/maps/place//data=!4m2!3m1!1s0x0:0xac6f62fa4628eb1c",
+        "location": {
+          "address": "2209 Magazine St, New Orleans, LA 70130, United States",
+          "country_code": "US",
+          "name": "DISTRICT Donuts Sliders Brew"
+        },
+        "questions": [
+          {
+            "question": "Order type",
+            "selected_option": "Dine in"
+          },
+          {
+            "question": "Price per person",
+            "selected_option": "$1–10"
+          },
+          {
+            "question": "Food",
+            "rating": 2
+          },
+          {
+            "question": "Service",
+            "rating": 4
+          },
+          {
+            "question": "Atmosphere",
+            "rating": 3
+          },
+          {
+            "question": "Noise level",
+            "selected_option": "Very quiet"
+          },
+          {
+            "question": "Wait time",
+            "selected_option": "No wait"
+          }
+        ],
+        "review_text_published": "We stopped at District Donuts because it was part of the New Orleans donut tour and figured it was worth a try. Unfortunately, the flavors we chose didn’t deliver. I tried the sangria donut and really didn’t like it—the yeasty flavor was overwhelming and took away from what could’ve been a fun twist. We also got the brownie batter donut, but it wasn’t nearly chocolaty enough and just felt underwhelming.\n\nWith so many great spots in the city, I won’t be going back next time."
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          -90.0687759,
+          29.9557645
+        ],
+        "type": "Point"
+      },
+      "properties": {
+        "date": "2025-05-20T01:17:26.633668Z",
+        "five_star_rating_published": 5,
+        "google_maps_url": "https://www.google.com/maps/place//data=!4m2!3m1!1s0x0:0xbbb24fa3f0588a4c",
+        "location": {
+          "address": "813 Bienville St, New Orleans, LA 70112, United States",
+          "country_code": "US",
+          "name": "French 75 Bar"
+        },
+        "questions": [
+          {
+            "question": "Price per person",
+            "selected_option": "$20–30"
+          },
+          {
+            "question": "Service",
+            "rating": 5
+          },
+          {
+            "question": "Atmosphere",
+            "rating": 5
+          },
+          {
+            "question": "Reservation",
+            "selected_option": "Not sure"
+          },
+          {
+            "question": "Wait time",
+            "selected_option": "No wait"
+          },
+          {
+            "question": "Seating type",
+            "selected_options": [
+              "Bar area"
+            ]
+          },
+          {
+            "question": "Parking space",
+            "selected_option": "Difficult to find parking"
+          },
+          {
+            "question": "Parking options",
+            "selected_options": [
+              "Parking is unavailable"
+            ]
+          },
+          {
+            "question": "Can you share more about these topics?",
+            "selected_options": [
+              "Parking"
+            ]
+          }
+        ],
+        "review_text_published": "Great cocktails made from scratch. Had a Ginn Fizz and it was delicious! 😋"
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          -93.1597125,
+          44.4566166
+        ],
+        "type": "Point"
+      },
+      "properties": {
+        "date": "2025-05-01T22:51:15.579148Z",
+        "five_star_rating_published": 5,
+        "google_maps_url": "https://www.google.com/maps/place//data=!4m2!3m1!1s0x0:0xdb4fe9f026b2b746",
+        "location": {
+          "address": "321 Division St S, Northfield, MN 55057, United States",
+          "country_code": "US",
+          "name": "Downtown Bicycles - Northfield"
+        },
+        "review_text_published": "Super friendly, knowledgeable staff, clean bike and they worked to reduce cost compared to original estimate."
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          -93.1713965,
+          44.9559830
+        ],
+        "type": "Point"
+      },
+      "properties": {
+        "date": "2025-02-05T22:12:11.097452Z",
+        "five_star_rating_published": 5,
+        "google_maps_url": "https://www.google.com/maps/place//data=!4m2!3m1!1s0x0:0xe840f40e5bff6d6c",
+        "location": {
+          "address": "1685 University Ave W, St Paul, MN 55104, United States",
+          "country_code": "US",
+          "name": "Milbern Clothing Co"
+        },
+        "review_text_published": "My wife and I had an amazing experience with David! From the moment we walked in, he was incredibly knowledgeable and attentive, making the whole process smooth and enjoyable. He felt more like a friend than just a salesman, engaging us with great conversation and personal stories from his travels around the world.\n\nDavid was fast and efficient, helping us find exactly what we were looking for without any pressure. He answered all of our questions with ease and made sure every detail was perfect. If you're looking for top-notch service and an expert who truly cares, David is the one to see! Highly recommend!"
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          -92.8944110,
+          45.3725590
+        ],
+        "type": "Point"
+      },
+      "properties": {
+        "date": "2025-02-02T16:14:57.204668Z",
+        "five_star_rating_published": 4,
+        "google_maps_url": "https://www.google.com/maps/place//data=!4m2!3m1!1s0x0:0x471d24a352a321dc",
+        "location": {
+          "address": "10470 South Ave, Chisago City, MN 55013, United States",
+          "country_code": "US",
+          "name": "The Northern Lake Tavern & Grill"
+        },
+        "questions": [
+          {
+            "question": "Price per person",
+            "selected_option": "$20–30"
+          },
+          {
+            "question": "Food",
+            "rating": 4
+          },
+          {
+            "question": "Service",
+            "rating": 3
+          },
+          {
+            "question": "Atmosphere",
+            "rating": 4
+          },
+          {
+            "question": "Recommended dishes",
+            "selected_options": [
+              "Buffalo Wings"
+            ]
+          }
+        ],
+        "review_text_published": "The wings were large, delicious and nice and crispy. The porker burger was also really good. Service was slow and the fish tacos were light on fish."
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          -93.2810472,
+          44.6906744
+        ],
+        "type": "Point"
+      },
+      "properties": {
+        "date": "2025-01-04T00:42:40.886484Z",
+        "five_star_rating_published": 5,
+        "google_maps_url": "https://www.google.com/maps/place//data=!4m2!3m1!1s0x0:0xb0fa0faecd618d8",
+        "location": {
+          "address": "17800 Kenwood Trail, Lakeville, MN 55044, United States",
+          "country_code": "US",
+          "name": "Culver’s"
+        },
+        "questions": [
+          {
+            "question": "Order type",
+            "selected_option": "Take out"
+          },
+          {
+            "question": "Meal type",
+            "selected_option": "Dinner"
+          },
+          {
+            "question": "Price per person",
+            "selected_option": "$10–20"
+          },
+          {
+            "question": "Food",
+            "rating": 5
+          },
+          {
+            "question": "Service",
+            "rating": 5
+          },
+          {
+            "question": "Atmosphere",
+            "rating": 5
+          },
+          {
+            "question": "Recommended dishes",
+            "selected_options": [
+              "Deluxe Cheeseburger Combo"
+            ]
+          }
+        ],
+        "review_text_published": "When my wife and I don't want to risk getting a bad meal we go to this Culver's, it's always reliably good. We don't have to guess because we know this location is always good."
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          -93.1672495,
+          44.9468465
+        ],
+        "type": "Point"
+      },
+      "properties": {
+        "date": "2024-11-18T18:20:45.375361Z",
+        "five_star_rating_published": 4,
+        "google_maps_url": "https://www.google.com/maps/place//data=!4m2!3m1!1s0x0:0x8e349c857815d8cb",
+        "location": {
+          "address": "181 Snelling Ave N, St Paul, MN 55104, United States",
+          "country_code": "US",
+          "name": "The Naughty Doner Co"
+        },
+        "questions": [
+          {
+            "question": "Order type",
+            "selected_option": "Dine in"
+          },
+          {
+            "question": "Meal type",
+            "selected_option": "Lunch"
+          },
+          {
+            "question": "Price per person",
+            "selected_option": "$10–20"
+          },
+          {
+            "question": "Food",
+            "rating": 4
+          },
+          {
+            "question": "Service",
+            "rating": 5
+          },
+          {
+            "question": "Atmosphere",
+            "rating": 4
+          },
+          {
+            "question": "Parking space",
+            "selected_option": "Difficult to find parking"
+          },
+          {
+            "question": "Parking options",
+            "selected_options": [
+              "Free street parking"
+            ]
+          },
+          {
+            "question": "Can you share more about these topics?",
+            "selected_options": [
+              "Parking"
+            ]
+          }
+        ],
+        "review_text_published": "I've been waiting for German döners forever. The food was delicious. The fries were cripy and well seasoned. The döner was good but too much toppings and could use more meat. My wife said the salad barely had any meat 😞. But still fantastic. The owner was super friendly and informative. Great service!"
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          -93.2072380,
+          44.7868692
+        ],
+        "type": "Point"
+      },
+      "properties": {
+        "date": "2024-10-31T01:48:56.053399Z",
+        "five_star_rating_published": 4,
+        "google_maps_url": "https://www.google.com/maps/place//data=!4m2!3m1!1s0x0:0xf773deda253b3381",
+        "location": {
+          "address": "1940 Rahncliff Ct, Eagan, MN 55122, United States",
+          "country_code": "US",
+          "name": "Southern Social Eagan"
+        },
+        "questions": [
+          {
+            "question": "Order type",
+            "selected_option": "Dine in"
+          },
+          {
+            "question": "Food",
+            "rating": 4
+          },
+          {
+            "question": "Service",
+            "rating": 4
+          },
+          {
+            "question": "Atmosphere",
+            "rating": 4
+          }
+        ],
+        "review_text_published": "For the most part the food and drinks are good. My wife loved the sweet potato fries and my brother said the burger was really good. The chicken sandwichs are good just slightly under seasoned. The brisket could use some mashed potatoes and gravy because it tastes like pot roast and not brisket you'd get from a BBQ joint."
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          -93.1332486,
+          44.9397543
+        ],
+        "type": "Point"
+      },
+      "properties": {
+        "date": "2024-10-18T02:25:28.877142Z",
+        "five_star_rating_published": 2,
+        "google_maps_url": "https://www.google.com/maps/place//data=!4m2!3m1!1s0x0:0xd991f118b36f69c8",
+        "location": {
+          "address": "788 Grand Ave, St Paul, MN 55105, United States",
+          "country_code": "US",
+          "name": "Red Rabbit St. Paul"
+        },
+        "questions": [
+          {
+            "question": "Order type",
+            "selected_option": "Dine in"
+          },
+          {
+            "question": "Price per person",
+            "selected_option": "$50–100"
+          },
+          {
+            "question": "Food",
+            "rating": 4
+          },
+          {
+            "question": "Service",
+            "rating": 2
+          },
+          {
+            "question": "Atmosphere",
+            "rating": 3
+          }
+        ],
+        "review_text_published": "Service was SUPER slow and the drinks/food were overpriced. Won't be back."
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          -92.3413162,
+          42.4944951
+        ],
+        "type": "Point"
+      },
+      "properties": {
+        "date": "2024-10-06T17:37:41.864770Z",
+        "five_star_rating_published": 5,
+        "google_maps_url": "https://www.google.com/maps/place//data=!4m2!3m1!1s0x0:0x314034e643903bd2",
+        "location": {
+          "address": "518 Jefferson St, Waterloo, IA 50701, United States",
+          "country_code": "US",
+          "name": "Carpenter's Diner"
+        },
+        "questions": [
+          {
+            "question": "Order type",
+            "selected_option": "Dine in"
+          },
+          {
+            "question": "Meal type",
+            "selected_option": "Breakfast"
+          },
+          {
+            "question": "Price per person",
+            "selected_option": "$10–20"
+          }
+        ]
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          -91.6775055,
+          41.8313599
+        ],
+        "type": "Point"
+      },
+      "properties": {
+        "date": "2024-10-05T03:58:06.411159Z",
+        "five_star_rating_published": 5,
+        "google_maps_url": "https://www.google.com/maps/place//data=!4m2!3m1!1s0x0:0x2fb0ae797c234ac7",
+        "location": {
+          "address": "1441 Marak Rd NW, Swisher, IA 52338, United States",
+          "name": "Cedar Ridge Distillery"
+        }
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          -93.3046468,
+          44.7456658
+        ],
+        "type": "Point"
+      },
+      "properties": {
+        "date": "2024-09-27T21:13:19.027486Z",
+        "five_star_rating_published": 1,
+        "google_maps_url": "https://www.google.com/maps/place//data=!4m2!3m1!1s0x0:0xc6bf2ad783bc5d9",
+        "location": {
+          "address": "1975 County Rd 42 W, Burnsville, MN 55306, United States",
+          "name": "Tires Plus"
+        },
+        "review_text_published": "*** UPDATE - Still waiting on my reimbursement and as you can see no reply. They know they're in the wrong.\nWorst experience ever! All they needed to do was change my oil and install 2 new tires. Picked up my car and all of a sudden my engine blew, later found out that they installed the wrong oil filter. They said they'd take care of me and install a \"brand new OEM engine\",  so later I asked to get a copy of the engine details to verify that it was indeed a new OEM engine and they said \"Why do you feel entitled to a new OEM engine\", ah because that's what you said you would do. Then they finished installing the used, unproven engine they got from a junk yard, I drove the car to WI for Christmas and all of a sudden the engine blows again. Finally I complained about loosing work and all the time i'm dealing with this issue and they wouldn't compensate me for all the missed work and expenses caused by their mistakes. I also talked to a couple rental car companies during this time and they said they've had the same experiences, one said they brought in a brand new car that had a flat tire. They got a call a little later saying their car broke down, they later found out that they forgot to put in an oil filter after they removed the one that was on there even though all they were supposed to do was fix the tire. Tires plus has no place still being in business. I'd avoid at all costs. Never going there again!"
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          -89.8917995,
+          45.9741614
+        ],
+        "type": "Point"
+      },
+      "properties": {
+        "date": "2024-09-27T17:44:03.580226Z",
+        "five_star_rating_published": 1,
+        "google_maps_url": "https://www.google.com/maps/place//data=!4m2!3m1!1s0x0:0x812ed45bb04baf75",
+        "location": {
+          "address": "510 Old Abe Rd, Lac Du Flambeau, WI 54538, United States",
+          "country_code": "US",
+          "name": "Lake of the Torches Resort Casino"
+        },
+        "questions": [
+          {
+            "question": "Rooms",
+            "rating": 1
+          },
+          {
+            "question": "Service",
+            "rating": 1
+          },
+          {
+            "question": "Location",
+            "rating": 1
+          }
+        ],
+        "review_text_published": "I won't be visiting. The tribe is blackmailing homeowners who've had access to their property since 1960 and want them to pay $20 million for the right to drive 1.3 miles to their homes. I say block their right to leave tribal land, block all entry to the tribal land and stop all state/federal subsidies since they're a sovereign nation."
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          -92.2044080,
+          44.6763032
+        ],
+        "type": "Point"
+      },
+      "properties": {
+        "date": "2024-08-19T16:34:54.896224Z",
+        "five_star_rating_published": 5,
+        "google_maps_url": "https://www.google.com/maps/place//data=!4m2!3m1!1s0x0:0xa183f62fbab1ff59",
+        "location": {
+          "address": "N 3939 150th St, Plum City, WI 54761, United States",
+          "country_code": "US",
+          "name": "Nugget Lake Snacks And Gifts"
+        },
+        "review_text_published": "An Amish roadside stand with fresh donuts, snacks and gifts. The donuts were a nice treat while camping. I was told about it by a woman at the Nugget Lake Campground. There aren't any signs to get here so I thought I'd post it so others could find it. It's just a shed along the road. It's on the honor system with a drop box to pay. There's another one if you head south down the street as well."
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          -86.7889723,
+          36.1584905
+        ],
+        "type": "Point"
+      },
+      "properties": {
+        "date": "2024-06-23T03:50:28.701122Z",
+        "five_star_rating_published": 2,
+        "google_maps_url": "https://www.google.com/maps/place//data=!4m2!3m1!1s0x0:0xd0197b69d735f18d",
+        "location": {
+          "address": "138 12th Ave N, Nashville, TN 37203, United States",
+          "name": "Puttshack - Nashville"
+        },
+        "review_text_published": "WAY over priced drinks. I ordered a double Captain Coke and it was $26. I won't be back."
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          -93.2279510,
+          44.0835704
+        ],
+        "type": "Point"
+      },
+      "properties": {
+        "date": "2024-05-08T15:22:05.970780Z",
+        "five_star_rating_published": 5,
+        "google_maps_url": "https://www.google.com/maps/place//data=!4m2!3m1!1s0x0:0x4683d73551dcf1c5",
+        "location": {
+          "address": "135 W Main St #0, Owatonna, MN 55060, United States",
+          "name": "On-The-Spot Appliance Service"
+        },
+        "review_text_published": "I recently had a fantastic experience with On-The-Spot Appliance Service! I was in need of a new motor for my LG dishwasher, and Orin and Barbra came to the rescue. From the moment I reached out to them, their customer service was exceptional.\n\nNot only were they able to quickly source the necessary part for my dishwasher, but they also went above and beyond in their kindness and professionalism. Orin and Barbra were incredibly friendly and accommodating throughout the entire process. Despite my offer to compensate them for their time, they insisted that I didn't owe them anything, which truly speaks volumes about their integrity and dedication to customer satisfaction.\n\nThanks to On-The-Spot Appliance Service, my dishwasher is now up and running smoothly again, and I couldn't be more grateful for their help. I highly recommend their services to anyone in need of appliance repairs. You won't find a more reliable and customer-focused team than Orin and Barbra!"
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          -93.1833496,
+          44.9648590
+        ],
+        "type": "Point"
+      },
+      "properties": {
+        "date": "2024-04-05T23:58:47.685668Z",
+        "five_star_rating_published": 2,
+        "google_maps_url": "https://www.google.com/maps/place//data=!4m2!3m1!1s0x0:0xfdc3117e65f4071c",
+        "location": {
+          "address": "755 Prior Ave N Suite #004, St Paul, MN 55104, United States",
+          "name": "Can Can Wonderland - St. Paul"
+        },
+        "review_text_published": "Came to play mini golf but found out there's an $11 \"cover charge\". Nope, didn't pay it and walked out instead. Won't be going back! I'll be going out to Minnetrista or Chaska instead. I'd assume 99% of people are going for mini golf and not for their arcade games."
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          -93.5058810,
+          44.9108854
+        ],
+        "type": "Point"
+      },
+      "properties": {
+        "date": "2024-02-05T15:37:08.691166Z",
+        "five_star_rating_published": 1,
+        "google_maps_url": "https://www.google.com/maps/place//data=!4m2!3m1!1s0x0:0x62f03329f694b985",
+        "location": {
+          "address": "17809 Hutchins Dr Suite 108, Minnetonka, MN 55345, United States",
+          "country_code": "US",
+          "name": "Dentistry By Design"
+        },
+        "review_text_published": "This company is being investigated by the Minnesota attorney general for paying for fake reviews."
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          0,
+          0
+        ],
+        "type": "Point"
+      },
+      "properties": {
+        "date": "2024-01-08T20:52:58.169992Z",
+        "five_star_rating_published": 1,
+        "google_maps_url": "https://www.google.com/maps/place//data=!4m2!3m1!1s0x0:0x891220a41522d433",
+        "review_text_published": "Idiot owners! Thanks Amagansett Press!",
+        "Comment": "No location information is available for this review"
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          11.5948805,
+          48.1114152
+        ],
+        "type": "Point"
+      },
+      "properties": {
+        "date": "2023-12-11T22:19:57.701139Z",
+        "five_star_rating_published": 4,
+        "google_maps_url": "https://www.google.com/maps/place//data=!4m2!3m1!1s0x0:0x8320b227b7858e6f",
+        "location": {
+          "address": "Schlierseestraße 77, 81539 München, Germany",
+          "country_code": "DE",
+          "name": "DJANGO'S"
+        },
+        "questions": [
+          {
+            "question": "Order type",
+            "selected_option": "Dine in"
+          },
+          {
+            "question": "Meal type",
+            "selected_option": "Dinner"
+          },
+          {
+            "question": "Price per person",
+            "selected_option": "€10–20"
+          },
+          {
+            "question": "Food",
+            "rating": 4
+          },
+          {
+            "question": "Service",
+            "rating": 4
+          },
+          {
+            "question": "Atmosphere",
+            "rating": 4
+          }
+        ],
+        "review_text_published": "It was good but to much vegetables and not enough meat. The Oreo baklava was delicious. Seemed to have coconut and a lot of Oreo in it."
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          0,
+          0
+        ],
+        "type": "Point"
+      },
+      "properties": {
+        "date": "2023-12-05T20:58:05.961541Z",
+        "five_star_rating_published": 4,
+        "google_maps_url": "https://www.google.com/maps/place//data=!4m2!3m1!1s0x0:0xc5ecd124bc5150ea",
+        "Comment": "No location information is available for this review"
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          -93.1775152,
+          44.7213327
+        ],
+        "type": "Point"
+      },
+      "properties": {
+        "date": "2023-11-16T17:29:39.735307Z",
+        "five_star_rating_published": 4,
+        "google_maps_url": "https://www.google.com/maps/place//data=!4m2!3m1!1s0x0:0x2df7ab042c711dd3",
+        "location": {
+          "address": "5545 157th St W, Apple Valley, MN 55124, United States",
+          "country_code": "US",
+          "name": "Texas Roadhouse"
+        },
+        "questions": [
+          {
+            "question": "Order type",
+            "selected_option": "Dine in"
+          },
+          {
+            "question": "Meal type",
+            "selected_option": "Lunch"
+          },
+          {
+            "question": "Price per person",
+            "selected_option": "$20–30"
+          },
+          {
+            "question": "Food",
+            "rating": 4
+          },
+          {
+            "question": "Service",
+            "rating": 5
+          },
+          {
+            "question": "Atmosphere",
+            "rating": 4
+          }
+        ]
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          -93.3267891,
+          44.7442711
+        ],
+        "type": "Point"
+      },
+      "properties": {
+        "date": "2023-11-16T17:28:09.888903Z",
+        "five_star_rating_published": 3,
+        "google_maps_url": "https://www.google.com/maps/place//data=!4m2!3m1!1s0x0:0x6a06f38f9ce59a98",
+        "location": {
+          "address": "14305 Ewing Ave S, Burnsville, MN 55306, United States",
+          "name": "Camp Bow Wow Burnsville"
+        },
+        "review_text_published": "Price keeps going up, no boarding packages anymore and a 3 day minimum for holidays (I don't need 3 days). I do like that you get 2 days off daycare when boarding vs others that go based on 24hrs."
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          -93.2822433,
+          44.7134945
+        ],
+        "type": "Point"
+      },
+      "properties": {
+        "date": "2023-11-16T17:24:32.458350Z",
+        "five_star_rating_published": 5,
+        "google_maps_url": "https://www.google.com/maps/place//data=!4m2!3m1!1s0x0:0x43bd266e10d46ba9",
+        "location": {
+          "address": "16290 Kenrick Loop, Lakeville, MN 55044, United States",
+          "name": "Gunner's Garage"
+        },
+        "review_text_published": "I was told by Apple Valley Ford that I had a leak in my turbo and it needed to be replaced before it caused damage and they needed to replace my backup camera. They wanted $3,100 for the turbo and $1,000 for the backup camera. I took it to Gunners Garage to get a second opinion and they said yes there is a slight leak and they hate to miss out on work but honestly there's no need to replace it, just bring it in every once in a while and we'll keep an eye on it. But if I want to replace it they can and the price was way better. They seem trustworthy and are super nice. I'll be bringing my vehicles here going forward."
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          -88.6096953,
+          44.7827623
+        ],
+        "type": "Point"
+      },
+      "properties": {
+        "date": "2023-11-03T02:55:50.998346Z",
+        "five_star_rating_published": 4,
+        "google_maps_url": "https://www.google.com/maps/place//data=!4m2!3m1!1s0x0:0x39b7d02e2bf80757",
+        "location": {
+          "address": "123 N Main St, Shawano, WI 54166, United States",
+          "country_code": "US",
+          "name": "Farm Inn' On Main"
+        },
+        "questions": [
+          {
+            "question": "Meal type",
+            "selected_option": "Breakfast"
+          }
+        ]
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          -93.2806145,
+          44.7143949
+        ],
+        "type": "Point"
+      },
+      "properties": {
+        "date": "2023-10-30T14:11:45.022002Z",
+        "five_star_rating_published": 2,
+        "google_maps_url": "https://www.google.com/maps/place//data=!4m2!3m1!1s0x0:0x44dbfac6aa17f153",
+        "location": {
+          "address": "16179 Kenrick Ave Ste 100, Lakeville, MN 55044, United States",
+          "country_code": "US",
+          "name": "Dunkin'"
+        },
+        "questions": [
+          {
+            "question": "Order type",
+            "selected_option": "Take out"
+          },
+          {
+            "question": "Meal type",
+            "selected_option": "Breakfast"
+          },
+          {
+            "question": "Price per person",
+            "selected_option": "$1–10"
+          }
+        ],
+        "review_text_published": "Update: Ordered a cup of Iced Coffee without the ice and they only end up giving you a half cup of coffee.\n\nWife went there 6:45 this morning and they only had 2 chocolate long johns left. That's because they were selling yesterdays donuts. I'd expect fresh donuts not day old hard ones."
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          -93.2858206,
+          44.6939941
+        ],
+        "type": "Point"
+      },
+      "properties": {
+        "date": "2023-10-08T02:09:09.643112Z",
+        "five_star_rating_published": 1,
+        "google_maps_url": "https://www.google.com/maps/place//data=!4m2!3m1!1s0x0:0x9ca515e2c3603fce",
+        "location": {
+          "address": "17599 Kenwood Trail, Lakeville, MN 55044, United States",
+          "country_code": "US",
+          "name": "Chipotle"
+        },
+        "questions": [
+          {
+            "question": "Order type",
+            "selected_option": "Take out"
+          },
+          {
+            "question": "Meal type",
+            "selected_option": "Lunch"
+          },
+          {
+            "question": "Price per person",
+            "selected_option": "$10–20"
+          },
+          {
+            "question": "Food",
+            "rating": 2
+          },
+          {
+            "question": "Service",
+            "rating": 1
+          },
+          {
+            "question": "Atmosphere",
+            "rating": 1
+          }
+        ],
+        "review_text_published": "This has to be one of the worst chipotles. It was crappy when they first opened under Wayne and it seems to have continued to get even worse. I will not be going back to this location and will make the drive to Burnsville instead. Today they had no change so had to purchase and leave a \"tip\" it use a cc. He also couldn't wrap a burrito and it fell apart the second I opened the wrapper. Only 3 employees, 1 for to go, 1 cashier and 1 making burritos. It took 45 min to get through the line and there weren't very many people. The grill and the whole restaurant was disgusting."
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          -87.6125960,
+          45.1245374
+        ],
+        "type": "Point"
+      },
+      "properties": {
+        "date": "2023-10-03T23:44:58.772307Z",
+        "five_star_rating_published": 2,
+        "google_maps_url": "https://www.google.com/maps/place//data=!4m2!3m1!1s0x0:0xe8c91c73bd8e6d5f",
+        "location": {
+          "address": "2812 10th St, Menominee, MI 49858, United States",
+          "country_code": "US",
+          "name": "Lume Cannabis Co. Menominee"
+        },
+        "review_text_published": "We were super disappointed in our experience. First you can't go in. It's online or drive up only. Second we ended up waiting from 4pm-6pm and the only reason we got help was the car next to us said they'd been there for 1hr 45 min and told the budtender that we were there before them. It also was also super rushed. Our tender was the manager and was really nice and apologized for the long weight and the handhelds not working."
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          -93.2841185,
+          44.7424690
+        ],
+        "type": "Point"
+      },
+      "properties": {
+        "date": "2023-08-21T22:31:21.075815Z",
+        "five_star_rating_published": 1,
+        "google_maps_url": "https://www.google.com/maps/place//data=!4m2!3m1!1s0x0:0x5138de47bc852826",
+        "location": {
+          "address": "14270 Buck Hill Rd #130, Burnsville, MN 55306, United States",
+          "name": "Renewal by Andersen of the Greater Twin Cities"
+        },
+        "questions": [
+          {
+            "question": "Negative",
+            "selected_options": [
+              "Professionalism"
+            ]
+          },
+          {
+            "question": "Did you use this business?",
+            "selected_option": "No"
+          }
+        ],
+        "review_text_published": "Just had someone come to the door, asked if I had any issues with any windows and I said I had one and explained. Then he asked for a phone number or email address to have someone come look at it, so I said I wasn't interested but thanks and have a great day, he just turned around and said with a snotty attitude \"wow complete 180\" and walked away. Brock was rude."
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          -93.2887624,
+          44.7475261
+        ],
+        "type": "Point"
+      },
+      "properties": {
+        "date": "2023-07-09T22:20:36.439154Z",
+        "five_star_rating_published": 2,
+        "google_maps_url": "https://www.google.com/maps/place//data=!4m2!3m1!1s0x0:0x62e8f5c37c34f7b8",
+        "location": {
+          "address": "728 County Rd 42 W, Burnsville, MN 55337, United States",
+          "country_code": "US",
+          "name": "Chipotle Mexican Grill"
+        },
+        "questions": [
+          {
+            "question": "Food",
+            "rating": 3
+          },
+          {
+            "question": "Service",
+            "rating": 3
+          },
+          {
+            "question": "Atmosphere",
+            "rating": 1
+          }
+        ],
+        "review_text_published": "Martha overbilled me and had an attitude with me when I politely explained what happened. Update: super messy, garbage overflowing, silverware station a mess and tables weren't cleaned."
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          -93.1564983,
+          44.8466312
+        ],
+        "type": "Point"
+      },
+      "properties": {
+        "date": "2023-07-04T02:19:47.942246Z",
+        "five_star_rating_published": 2,
+        "google_maps_url": "https://www.google.com/maps/place//data=!4m2!3m1!1s0x0:0x8a1093393b454d9e",
+        "location": {
+          "address": "3010 Eagandale Pl, Eagan, MN 55121, United States",
+          "country_code": "US",
+          "name": "Lone Oak Bar and Grill"
+        },
+        "questions": [
+          {
+            "question": "Food",
+            "rating": 2
+          },
+          {
+            "question": "Service",
+            "rating": 2
+          },
+          {
+            "question": "Atmosphere",
+            "rating": 3
+          }
+        ],
+        "review_text_published": "Tried the bacon jack burger and it was inedible. I could only eat 2 bites. Was way too salty."
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          -93.7427266,
+          44.8440867
+        ],
+        "type": "Point"
+      },
+      "properties": {
+        "date": "2023-06-12T14:43:20.150327Z",
+        "five_star_rating_published": 3,
+        "google_maps_url": "https://www.google.com/maps/place//data=!4m2!3m1!1s0x0:0x584720449c261e74",
+        "location": {
+          "address": "8785 Airport Rd, Waconia, MN 55387, United States",
+          "country_code": "US",
+          "name": "Schram Vineyards Winery, Brewery & Restaurant"
+        },
+        "review_text_published": "I liked the venue and the staff was friendly but wasn't a fan of the wines. They tasted a little vinegary almost like kombucha."
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          -93.8045626,
+          44.8356347
+        ],
+        "type": "Point"
+      },
+      "properties": {
+        "date": "2023-06-12T14:39:05.296633Z",
+        "five_star_rating_published": 2,
+        "google_maps_url": "https://www.google.com/maps/place//data=!4m2!3m1!1s0x0:0xbebcf9b42b98f72e",
+        "location": {
+          "address": "1320 Mill Ln, Waconia, MN 55387, United States",
+          "name": "J. Carver Distillery"
+        },
+        "review_text_published": "Only open for 4 hours a week."
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          -93.7049560,
+          44.9256636
+        ],
+        "type": "Point"
+      },
+      "properties": {
+        "date": "2023-06-11T20:38:14.755081Z",
+        "five_star_rating_published": 4,
+        "google_maps_url": "https://www.google.com/maps/place//data=!4m2!3m1!1s0x0:0xc5dbf34903f15f02",
+        "location": {
+          "address": "7110 County Rd 110 W Ext, Minnetrista, MN 55364, United States",
+          "name": "Big Stone Mini Golf"
+        },
+        "questions": [
+          {
+            "question": "Visited on",
+            "selected_option": "Weekend"
+          },
+          {
+            "question": "Wait time",
+            "selected_option": "30–60 min"
+          },
+          {
+            "question": "Reservation recommended",
+            "selected_option": "Not sure"
+          },
+          {
+            "question": "Price for adult entry",
+            "selected_option": "$11–15"
+          }
+        ]
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          -93.7781304,
+          44.8881978
+        ],
+        "type": "Point"
+      },
+      "properties": {
+        "date": "2023-06-09T03:08:27.336434Z",
+        "five_star_rating_published": 3,
+        "google_maps_url": "https://www.google.com/maps/place//data=!4m2!3m1!1s0x0:0x79b9547280a5e5f8",
+        "location": {
+          "address": "9950 N Shore Rd, Waconia, MN 55387, United States",
+          "country_code": "US",
+          "name": "Sovereign Estate Winery"
+        },
+        "questions": [
+          {
+            "question": "Visited on",
+            "selected_option": "Weekend"
+          },
+          {
+            "question": "Wait time",
+            "selected_option": "No wait"
+          },
+          {
+            "question": "Reservation recommended",
+            "selected_option": "No"
+          },
+          {
+            "question": "Price for adult entry",
+            "selected_option": "$21–30"
+          }
+        ]
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          -92.7136760,
+          45.3657100
+        ],
+        "type": "Point"
+      },
+      "properties": {
+        "date": "2023-06-03T20:33:37.063341Z",
+        "five_star_rating_published": 5,
+        "google_maps_url": "https://www.google.com/maps/place//data=!4m2!3m1!1s0x0:0x13d365ab6918e88",
+        "location": {
+          "address": "28776 St Croix Trail N, Shafer, MN 55074, United States",
+          "country_code": "US",
+          "name": "Slattengren Maple Syrup"
+        },
+        "questions": [
+          {
+            "question": "Food",
+            "rating": 5
+          },
+          {
+            "question": "Service",
+            "rating": 5
+          },
+          {
+            "question": "Atmosphere",
+            "rating": 5
+          }
+        ],
+        "review_text_published": "Super friendly owners, very good maple syrup and ice cream."
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          -78.8011000,
+          35.8688350
+        ],
+        "type": "Point"
+      },
+      "properties": {
+        "date": "2022-11-17T15:34:21.379540Z",
+        "five_star_rating_published": 1,
+        "google_maps_url": "https://www.google.com/maps/place//data=!4m2!3m1!1s0x0:0xcec95d3a747ea68a",
+        "location": {
+          "address": "1000 Rental Car Dr, Morrisville, NC 27560, United States",
+          "country_code": "US",
+          "name": "Budget Car Rental"
+        },
+        "review_text_published": "I rented a car from here a few weeks in advance. I checked in the day before and arrived for pickup on time. There's absolutely no reason the car shouldn't have been available. They said they were completely out of vehicles and there was about 60+ people in the room. I waited for 1 ½ hrs to find out that they didn't have a car. They then shuttled me back to the airport but the hotel shuttle was no longer running so I had to pay for an Uber to take me to my hotel. The next day I tried calling 5 times and no one answered. So I had no choice but to take the hotel shuttle to the airport and then the rental shuttle to the rental location hoping they have a car available. Then I had to wait another 1½ hrs to finally get my car. They said they would give me a credit for 2 days but then when I came back they said they couldn't because I pre paid, so I called corporate and they said they couldn't since it was the location that promised the compensation and is have to work it out with them. So nope not going with budget. I guess you get what you pay for and sometimes not even that."
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          -93.3375698,
+          45.1964390
+        ],
+        "type": "Point"
+      },
+      "properties": {
+        "date": "2022-10-24T17:16:03.386886Z",
+        "five_star_rating_published": 2,
+        "google_maps_url": "https://www.google.com/maps/place//data=!4m2!3m1!1s0x0:0xa716806588b0dbce",
+        "location": {
+          "address": "2780 Main St NW, Coon Rapids, MN 55448, United States",
+          "country_code": "US",
+          "name": "Texas Roadhouse"
+        },
+        "questions": [
+          {
+            "question": "Order type",
+            "selected_option": "Dine in"
+          },
+          {
+            "question": "Meal type",
+            "selected_option": "Dinner"
+          }
+        ],
+        "review_text_published": "Called at 11AM to get on the whitelist for a party of 12 at 6:30 and was told I had to call back at 4. So I did and then was told the maximum table size is 6 and the party would have to be split between 2 tables and that the tables would be first come first server so they most likely wouldn't be next to each other. It was for a birthday party. If I would've know that I would've made reservations elsewhere days before. So this made me have to call around last minute and let everyone know we had to change to a different restaurant. If you have a party of mor than 6 go elsewhere. I don't think I'll be going there even if I have a party of 6 or less."
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          -93.1587814,
+          44.8345975
+        ],
+        "type": "Point"
+      },
+      "properties": {
+        "date": "2022-10-12T21:24:08.252070Z",
+        "five_star_rating_published": 2,
+        "google_maps_url": "https://www.google.com/maps/place//data=!4m2!3m1!1s0x0:0x7f45e619a296472f",
+        "location": {
+          "address": "1298 Promenade Pl, Eagan, MN 55121, United States",
+          "country_code": "US",
+          "name": "Potbelly"
+        },
+        "questions": [
+          {
+            "question": "Food",
+            "rating": 2
+          },
+          {
+            "question": "Service",
+            "rating": 1
+          },
+          {
+            "question": "Atmosphere",
+            "rating": 1
+          }
+        ],
+        "review_text_published": "Online ordering only last night and the time before both my wife and I got a bad end peice of roast beef that was inedible. Plus overly salty. Don't inconvenience your customers because you can't figure out how to hire people. It's also age discrimination because elderly people can't order online."
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          -93.3328580,
+          44.7458494
+        ],
+        "type": "Point"
+      },
+      "properties": {
+        "date": "2022-08-30T17:18:15.859001Z",
+        "five_star_rating_published": 1,
+        "google_maps_url": "https://www.google.com/maps/place//data=!4m2!3m1!1s0x0:0x203bbe98ebc58d7c",
+        "location": {
+          "address": "4233 Egan Dr, Savage, MN 55378, United States",
+          "country_code": "US",
+          "name": "Sonic Drive-In"
+        },
+        "questions": [
+          {
+            "question": "Order type",
+            "selected_option": "Take out"
+          },
+          {
+            "question": "Meal type",
+            "selected_option": "Lunch"
+          }
+        ],
+        "review_text_published": "I originally went to this location when they first opened. Sonic was promoting a $2 banana split. So I thought why not try it out so I ordered a meal and the $2 banana split. Then they told me that they aren't participating in that promotion since they're new. I ended up getting the meal anyways and didn't get the banana split. The meal sucked and so diff the customer service from the store and corporate. I said I'd never go again.\n\nUpdate: My wife has never been to Sonic because she know my distain for them. But she wanted to try a diet cherry slushy but we couldn't figure it out in the app so we went to the drive-up screen and asked and her response was I don't know and to call corporate. If you go in the app you can add diet flavoring but you can't remove the original flavoring. So this just confirms Sonic sucks and you should go elsewhere."
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          -77.4332704,
+          37.5334459
+        ],
+        "type": "Point"
+      },
+      "properties": {
+        "date": "2022-06-16T18:13:28.099848Z",
+        "five_star_rating_published": 4,
+        "google_maps_url": "https://www.google.com/maps/place//data=!4m2!3m1!1s0x0:0x8161c1b19e6747d5",
+        "location": {
+          "address": "139 Virginia St, Richmond, VA 23219, United States",
+          "country_code": "US",
+          "name": "Riverfront Canal Cruises"
+        }
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          -77.5857716,
+          37.6478773
+        ],
+        "type": "Point"
+      },
+      "properties": {
+        "date": "2022-06-10T20:06:30.529256Z",
+        "five_star_rating_published": 5,
+        "google_maps_url": "https://www.google.com/maps/place//data=!4m2!3m1!1s0x0:0xee74161ca9ddc890",
+        "location": {
+          "address": "4101 Dominion Blvd Suite 200, Glen Allen, VA 23060, United States",
+          "country_code": "US",
+          "name": "Whitley's Peanut Factory - Richmond"
+        },
+        "review_text_published": "Tammy was very kind and informative. Even gave us some tips since we're visiting from out of town. She offered us samples and everything we tried was really good."
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          -77.4724827,
+          37.5739656
+        ],
+        "type": "Point"
+      },
+      "properties": {
+        "date": "2022-05-30T00:09:50.674013Z",
+        "five_star_rating_published": 3,
+        "google_maps_url": "https://www.google.com/maps/place//data=!4m2!3m1!1s0x0:0xede368e306b01aff",
+        "location": {
+          "address": "1708 Belleville St, Richmond, VA 23230, United States",
+          "country_code": "US",
+          "name": "Brambly Park"
+        },
+        "review_text_published": "Cocktail was over priced and loaded with ice. Basically paid $16 for a cup of ice and a little pre made punch.  I also understand some places charge a service fee in lue of tipping but then get rid of the tipping option so people don't accidently double tip. Menu wasn't user friendly, some items had descriptions but most didn't. Other than that it was a nice atmosphere and nice entertainment but not worth it's price. There's no way I'd spend a couple hours here eating and drinking. I'd prefer to go to main line brewery."
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          -93.2209751,
+          44.7160446
+        ],
+        "type": "Point"
+      },
+      "properties": {
+        "date": "2022-02-08T00:55:39.171190Z",
+        "five_star_rating_published": 2,
+        "google_maps_url": "https://www.google.com/maps/place//data=!4m2!3m1!1s0x0:0xa82cc57d89769c89",
+        "location": {
+          "address": "7626 160th St W, Lakeville, MN 55044, United States",
+          "country_code": "US",
+          "name": "Penzeys Spices"
+        },
+        "review_text_published": "Went to pick up a couple spices and onces again closed for online ordering only. They were opened for in-store shopping and now not. We have to start living with COVID and stop fearing it. If you want to require masks then do so but you can be open and be safe at the same time. If someone has health issues they can order online. *I'm all for masks and vaccines"
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          -93.1456366,
+          44.6389189
+        ],
+        "type": "Point"
+      },
+      "properties": {
+        "date": "2022-01-24T02:08:27.700962Z",
+        "five_star_rating_published": 4,
+        "google_maps_url": "https://www.google.com/maps/place//data=!4m2!3m1!1s0x0:0x42efec4db13040eb",
+        "location": {
+          "address": "216 Oak St, Farmington, MN 55024, United States",
+          "country_code": "US",
+          "name": "Sweet Kneads Farmington Bakery"
+        },
+        "review_text_published": "Great service. No oily flavor. Good size. The only downside was the chocolate icing lacked flavor and was bland."
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          -93.2519986,
+          44.6575734
+        ],
+        "type": "Point"
+      },
+      "properties": {
+        "date": "2022-01-11T23:54:24.721206Z",
+        "five_star_rating_published": 5,
+        "google_maps_url": "https://www.google.com/maps/place//data=!4m2!3m1!1s0x0:0xe3c47c67f6dc7b06",
+        "location": {
+          "address": "20275 Heritage Dr, Lakeville, MN 55044, United States",
+          "name": "WaterWerks Car Wash"
+        }
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          -93.2855121,
+          44.6931757
+        ],
+        "type": "Point"
+      },
+      "properties": {
+        "date": "2021-10-18T16:51:54.521730Z",
+        "five_star_rating_published": 2,
+        "google_maps_url": "https://www.google.com/maps/place//data=!4m2!3m1!1s0x0:0xbf647f5ccd0ad697",
+        "location": {
+          "address": "17665 Kenwood Trail, Lakeville, MN 55044, United States",
+          "country_code": "US",
+          "name": "CVS"
+        },
+        "review_text_published": "Every time I call in to talk to the pharmacist about my prescriptions she's always short and has an attitude. I've talked to her twice and both times nothing but attitude and I've been extremely friendly and had all my information ready. She should find a different job or stay behind the scenes."
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          -93.2873945,
+          44.6951331
+        ],
+        "type": "Point"
+      },
+      "properties": {
+        "date": "2021-10-11T01:55:19.153077Z",
+        "five_star_rating_published": 2,
+        "google_maps_url": "https://www.google.com/maps/place//data=!4m2!3m1!1s0x0:0xddc6c9d301bf2822",
+        "location": {
+          "address": "10950 175th Ct W, Lakeville, MN 55044, United States",
+          "country_code": "US",
+          "name": "Dairy Queen Grill & Chill"
+        },
+        "review_text_published": "Lobby closed, looong line at the drive through, all lights were off (at 7 they don't close till 9) and $5+ for a small Oreo blizzard."
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          -87.6110641,
+          45.1910764
+        ],
+        "type": "Point"
+      },
+      "properties": {
+        "date": "2021-10-10T22:58:17.453929Z",
+        "five_star_rating_published": 5,
+        "google_maps_url": "https://www.google.com/maps/place//data=!4m2!3m1!1s0x0:0x9955d86abd910449",
+        "location": {
+          "address": "N2190 US-41, Menominee, MI 49858, United States",
+          "country_code": "US",
+          "name": "Whistle Stop"
+        },
+        "questions": [
+          {
+            "question": "Order type",
+            "selected_option": "Dine in"
+          },
+          {
+            "question": "Meal type",
+            "selected_option": "Dinner"
+          },
+          {
+            "question": "Price per person",
+            "selected_option": "$30–50"
+          }
+        ],
+        "review_text_published": "Super friendly staff. My wife and I had their broasted chicken, salad bar and patato. Plenty of food and a great price. Great drinks as well. The owners friendly and works hard right along with her employees."
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          -87.6114258,
+          45.1436718
+        ],
+        "type": "Point"
+      },
+      "properties": {
+        "date": "2021-10-10T22:52:10.958539Z",
+        "five_star_rating_published": 5,
+        "google_maps_url": "https://www.google.com/maps/place//data=!4m2!3m1!1s0x0:0xf48b341892812966",
+        "location": {
+          "address": "915 48th Ave, Menominee, MI 49858, United States",
+          "country_code": "US",
+          "name": "Yooper Winery"
+        },
+        "review_text_published": "My wife and I first tried Yooper wines in Mackinaw City and ended up buying 2 cases. We ran out and needed to take the 5hr ( 10 round trip) drive to stock back up. Owner John and I think his wife were very friendly and genuine. We love their wines and with such great owners we'll be back for sure!"
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          -93.3819556,
+          44.7416888
+        ],
+        "type": "Point"
+      },
+      "properties": {
+        "date": "2021-09-16T23:45:50.809453Z",
+        "five_star_rating_published": 5,
+        "google_maps_url": "https://www.google.com/maps/place//data=!4m2!3m1!1s0x0:0x1517b7861aaa1160",
+        "location": {
+          "address": "6880 Boudin St NE #185, Prior Lake, MN 55372, United States",
+          "country_code": "US",
+          "name": "Eileen's Colossal Cookies"
+        },
+        "review_text_published": "Delicious cookies and great prices."
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          -94.3104629,
+          46.6032104
+        ],
+        "type": "Point"
+      },
+      "properties": {
+        "date": "2021-08-29T22:28:59.937505Z",
+        "five_star_rating_published": 2,
+        "google_maps_url": "https://www.google.com/maps/place//data=!4m2!3m1!1s0x0:0xffef788145d4160e",
+        "location": {
+          "address": "30849 1st St, Pequot Lakes, MN 56472, United States",
+          "country_code": "US",
+          "name": "Sweet Life Bakery"
+        },
+        "review_text_published": "We were looking for a birthday cake for a friend. Wanted something local and hand made. Called multiple times, voicemail was full, emailed and filled out the online form and still no answer. Finally called super early the following week and was able to talk to the owner. She was approved we needed a cake in 2 days. Well if you had answered or returned caller it would've been a week notice. She was really nice in person. The cake itself was SUPER dry and dense like a pound cake, the frosting was stiff as well. Not very flavorful or enough fruit filling. We did let it sit out for an hr+ to thaw. We ended up throwing away half the cake."
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          -93.5551021,
+          45.3012649
+        ],
+        "type": "Point"
+      },
+      "properties": {
+        "date": "2021-08-28T17:56:22.878835Z",
+        "five_star_rating_published": 1,
+        "google_maps_url": "https://www.google.com/maps/place//data=!4m2!3m1!1s0x0:0x6efdcc6ae6135a8d",
+        "location": {
+          "address": "18201 Carson Ct NW, Elk River, MN 55330, United States",
+          "country_code": "US",
+          "name": "Chipotle Mexican Grill"
+        },
+        "review_text_published": "Online ordering only! Even though people are all hanging out waiting anyways. Employees don't come ask the people waiting so they could potentially make it early. Won't be back to this location!"
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          -93.3614125,
+          44.5735457
+        ],
+        "type": "Point"
+      },
+      "properties": {
+        "date": "2021-06-18T12:57:04.043728Z",
+        "five_star_rating_published": 2,
+        "google_maps_url": "https://www.google.com/maps/place//data=!4m2!3m1!1s0x0:0xc19b48cd5a1ab10e",
+        "location": {
+          "address": "7875 Old Town Rd, Elko New Market, MN 55054, United States",
+          "country_code": "US",
+          "name": "Firehouse Grille"
+        },
+        "review_text_published": "The foods not bad, seasoned fries are good. A little overpriced. Love the brownie Sunday. Avoid the chicken parmesan. Drinks are ok but good beer selection. They used to have a musician that provided good ambiance but haven't had in a long time. That was one of the main reasons to go. We also had a rehearsal dinner here. First they charged a fee. We negotiated them down to $100. I didn't feel there should be a fee since we're bringing in a big group of customers and just want to give them a heads up. Then they built in gratuity and my wife accidently tipped 20% on top of the %15 built in. It took over 3+ months to get the 15% back, said it was in the mail and never showed. I finally threatened to come take it out of the register and then they gave it back.  I'd still recommend them, just could be so much better.\n\nUpdate: Went there the other day and were served 2 drinks right away, the server was super attentive but after the second drink she pretended we weren't there. She took our drink and didn't ask if either of us wanted another. We would've stuck around but it seemed like it was 2 drinks and then ignore them so we left. Weird\n\nUpdate 2: Updated their menu and got rid of the fried mushrooms. That was one of our main reasons left to go."
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          -93.2196712,
+          44.6425873
+        ],
+        "type": "Point"
+      },
+      "properties": {
+        "date": "2021-05-14T22:46:36.375557Z",
+        "five_star_rating_published": 1,
+        "google_maps_url": "https://www.google.com/maps/place//data=!4m2!3m1!1s0x0:0x3501e63b8f328a1d",
+        "location": {
+          "address": "21111 Cedar Ave, Lakeville, MN 55044, United States",
+          "name": "Jeff Belzer Chevrolet Service Center"
+        }
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          -93.2975330,
+          44.9485656
+        ],
+        "type": "Point"
+      },
+      "properties": {
+        "date": "2021-05-12T13:32:58.080006Z",
+        "five_star_rating_published": 2,
+        "google_maps_url": "https://www.google.com/maps/place//data=!4m2!3m1!1s0x0:0x2d662235765b217a",
+        "location": {
+          "address": "1406 W Lake St suite 202-203, Minneapolis, MN 55408, United States",
+          "name": "Liberte Construction"
+        },
+        "questions": [
+          {
+            "question": "Negative",
+            "selected_options": [
+              "Responsiveness",
+              "Punctuality",
+              "Professionalism"
+            ]
+          },
+          {
+            "question": "Services",
+            "selected_options": [
+              "Roof repair"
+            ]
+          },
+          {
+            "question": "Did you use this business?",
+            "selected_option": "Yes"
+          }
+        ],
+        "review_text_published": "LIEN!!! Go with someone else. They don't return calls, can't get ahold of the office, they say they submitted documents to your insurance company and they didn't, they say they'll call you back and don't, you ask for an estimate and never get it, they outsource their supplemental department who took forever to get the supplemental information to my insurance company, I'm not the contractor, I shouldn't have to track, verify and do your job. I've been dealing with Liberte Construction for the past 3 years on some storm damage that happened in 2019. They just finished the siding a couple months ago but did a bad job on it and said they'd be out to fix it but I haven't heard anything from them since. Now all of a sudden I get a call from the CEO Steve LaLiberte about putting a lean against my house for not paying the depreciation. Well your company said you'd fix my siding that your crew screwed up on and I haven't heard from them since. I'm not paying the depreciation until the work is complete. The office also doesn't answer calls and when they do they have an attitude, tell you they'll call you back and never do and say they submitted the info to your insurance company but when you call your insurance company they say they haven't received anything yet. I was planning on having them replace my gutters as well but after 3 months of trying to get an estimate I gave up and told them nevermind I'll go with someone else. They just said \"ok\". They eventually got the job done but threatened to put a lien against my house while waiting for them to verify they fixed the siding. Save you stress and hassle and go with someone else. Moe was good but the office and management don't care."
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          -93.2431620,
+          44.6490168
+        ],
+        "type": "Point"
+      },
+      "properties": {
+        "date": "2021-03-27T22:20:33.560565Z",
+        "five_star_rating_published": 5,
+        "google_maps_url": "https://www.google.com/maps/place//data=!4m2!3m1!1s0x0:0x36feac4ac49f9920",
+        "location": {
+          "address": "20751 Holyoke Ave, Lakeville, MN 55044, United States",
+          "country_code": "US",
+          "name": "B-52 Burgers and Brew Lakeville"
+        }
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          -93.2986782,
+          44.9521666
+        ],
+        "type": "Point"
+      },
+      "properties": {
+        "date": "2021-03-13T18:05:34.239206Z",
+        "five_star_rating_published": 4,
+        "google_maps_url": "https://www.google.com/maps/place//data=!4m2!3m1!1s0x0:0x53ac804dadc58b32",
+        "location": {
+          "address": "1424 W 28th St, Minneapolis, MN 55408, United States",
+          "country_code": "US",
+          "name": "Isles Bun & Coffee"
+        },
+        "review_text_published": "Very friendly service, reasonable prices, coffee cake was delicious but did have nuts in it and cinnamon rolls definitely tasted handmade but to bready and not enough cinnamon."
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          -93.2196427,
+          44.7307467
+        ],
+        "type": "Point"
+      },
+      "properties": {
+        "date": "2021-03-10T03:47:51.003816Z",
+        "five_star_rating_published": 4,
+        "google_maps_url": "https://www.google.com/maps/place//data=!4m2!3m1!1s0x0:0x8460282252a2451f",
+        "location": {
+          "address": "7586 150th St W, Apple Valley, MN 55124, United States",
+          "country_code": "US",
+          "name": "The Barbershop A Hair Salon for Men"
+        }
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          -93.1599460,
+          44.4574225
+        ],
+        "type": "Point"
+      },
+      "properties": {
+        "date": "2021-03-10T03:47:42.378613Z",
+        "five_star_rating_published": 5,
+        "google_maps_url": "https://www.google.com/maps/place//data=!4m2!3m1!1s0x0:0x9fd6fe1ed73b2605",
+        "location": {
+          "address": "302 Division St S B, Northfield, MN 55057, United States",
+          "country_code": "US",
+          "name": "The Contented Cow"
+        }
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          -93.2971804,
+          44.6500855
+        ],
+        "type": "Point"
+      },
+      "properties": {
+        "date": "2021-02-03T00:43:11.996049Z",
+        "five_star_rating_published": 2,
+        "google_maps_url": "https://www.google.com/maps/place//data=!4m2!3m1!1s0x0:0x674f2962e6572b27",
+        "location": {
+          "address": "20710 Keokuk Ave, Lakeville, MN 55044, United States",
+          "country_code": "US",
+          "name": "Walmart Supercenter"
+        },
+        "review_text_published": "I guess masks are optional at this walmart. Within 5 minutes I see about 4 people not wearing a mask. Not 1 employee said a thing."
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          -93.2975316,
+          44.7470193
+        ],
+        "type": "Point"
+      },
+      "properties": {
+        "date": "2021-01-12T16:24:18.488961Z",
+        "five_star_rating_published": 2,
+        "google_maps_url": "https://www.google.com/maps/place//data=!4m2!3m1!1s0x0:0xa89d9b0d7066593f",
+        "location": {
+          "address": "1404 County Rd 42 W, Burnsville, MN 55337, United States",
+          "country_code": "US",
+          "name": "Five Guys"
+        },
+        "review_text_published": "The burger was soggy and not very good. They also added bacon to my wife's burger and she doesn't like bacon. I way prefer Culver's!"
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          -93.5130910,
+          44.8006067
+        ],
+        "type": "Point"
+      },
+      "properties": {
+        "date": "2020-11-22T16:13:04.101836Z",
+        "five_star_rating_published": 1,
+        "google_maps_url": "https://www.google.com/maps/place//data=!4m2!3m1!1s0x0:0x18c6be8187919f45",
+        "location": {
+          "address": "1037 1st Ave E, Shakopee, MN 55379, United States",
+          "country_code": "US",
+          "name": "Donut Connection"
+        },
+        "review_text_published": "Such a disappointment! You know they're bad when you have one and throw the rest away! They used to be my favorite place to get donuts. My wife and I drove 45 minutes each way from Lakeville. The new owners completely ruined this place. The donuts are oily, over cooked, almost no filling. They used to be perfectly delicious, soft, pillowy and no oil taste. I've given them a couple chances and time but will not be back again. Most of the reviews were from when the previous owners ran it so I wouldn't trust the reviews. You will be disappointed!"
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          -93.3330092,
+          44.8571906
+        ],
+        "type": "Point"
+      },
+      "properties": {
+        "date": "2020-09-20T00:12:15.799910Z",
+        "five_star_rating_published": 1,
+        "google_maps_url": "https://www.google.com/maps/place//data=!4m2!3m1!1s0x0:0x56e363a90024273d",
+        "location": {
+          "address": "4217 American Blvd W, Bloomington, MN 55437, United States",
+          "country_code": "US",
+          "name": "Senser’s"
+        },
+        "review_text_published": "I can't believe anyone would support the Sensers! A criminal and shouldn't be in business."
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          -94.2900111,
+          46.5217090
+        ],
+        "type": "Point"
+      },
+      "properties": {
+        "date": "2020-08-30T03:30:08.117233Z",
+        "five_star_rating_published": 3,
+        "google_maps_url": "https://www.google.com/maps/place//data=!4m2!3m1!1s0x0:0x3ee830249329406c",
+        "location": {
+          "address": "25559 Main St, Nisswa, MN 56468, United States",
+          "country_code": "US",
+          "name": "Main Street Ale House"
+        },
+        "review_text_published": "Mediocre food and the water was gross."
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          -94.1309305,
+          46.5792089
+        ],
+        "type": "Point"
+      },
+      "properties": {
+        "date": "2020-08-30T03:29:00.826517Z",
+        "five_star_rating_published": 3,
+        "google_maps_url": "https://www.google.com/maps/place//data=!4m2!3m1!1s0x0:0x1abbd59a5d2a5e0f",
+        "location": {
+          "address": "13036 SW Horseshoe Lake Rd, Merrifield, MN 56465, United States",
+          "country_code": "US",
+          "name": "Mission Tavern"
+        },
+        "review_text_published": "Food was ok and drinks seemed like they were a mix."
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          -94.1970049,
+          46.6559499
+        ],
+        "type": "Point"
+      },
+      "properties": {
+        "date": "2020-08-30T03:27:40.991862Z",
+        "five_star_rating_published": 5,
+        "google_maps_url": "https://www.google.com/maps/place//data=!4m2!3m1!1s0x0:0x5ff452401ee9b53e",
+        "location": {
+          "address": "34757 Co Rd 39, Pequot Lakes, MN 56472, United States",
+          "country_code": "US",
+          "name": "Norway Ridge Supper Club"
+        },
+        "review_text_published": "Dinner was really good and great staff!"
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          -94.1978836,
+          46.6606597
+        ],
+        "type": "Point"
+      },
+      "properties": {
+        "date": "2020-08-30T03:26:40.785227Z",
+        "five_star_rating_published": 2,
+        "google_maps_url": "https://www.google.com/maps/place//data=!4m2!3m1!1s0x0:0x32e1478c37eaaeed",
+        "location": {
+          "address": "35002 Co Rd 39, Pequot Lakes, MN 56472, United States",
+          "country_code": "US",
+          "name": "Old Milwaukee Club Saloon & Eatery"
+        },
+        "review_text_published": "Old-school standard dive bar. Bartender wasn't friendly."
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          -94.1165394,
+          46.6983834
+        ],
+        "type": "Point"
+      },
+      "properties": {
+        "date": "2020-08-30T03:25:40.760619Z",
+        "five_star_rating_published": 4,
+        "google_maps_url": "https://www.google.com/maps/place//data=!4m2!3m1!1s0x0:0xea78dfe2ba2627c0",
+        "location": {
+          "address": "37627 Co Rd 66, Crosslake, MN 56442, United States",
+          "country_code": "US",
+          "name": "Moonlite Bay Family Restaurant"
+        },
+        "review_text_published": "Food and service was good. Didn't seem the cleanest though."
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          -94.2884562,
+          46.5202102
+        ],
+        "type": "Point"
+      },
+      "properties": {
+        "date": "2020-08-29T03:07:27.685942Z",
+        "five_star_rating_published": 2,
+        "google_maps_url": "https://www.google.com/maps/place//data=!4m2!3m1!1s0x0:0xdd6e6e6ba1cb6857",
+        "location": {
+          "address": "25452 Main St, Nisswa, MN 56468, United States",
+          "country_code": "US",
+          "name": "The Chocolate Ox"
+        },
+        "review_text_published": "They say they have 28+ flavors and list the flavors but didn't have the flavor I wanted anytime I went. You should always have kitty kitty bang bang."
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          -94.3603938,
+          46.4229710
+        ],
+        "type": "Point"
+      },
+      "properties": {
+        "date": "2020-08-29T03:05:02.953498Z",
+        "five_star_rating_published": 2,
+        "google_maps_url": "https://www.google.com/maps/place//data=!4m2!3m1!1s0x0:0x5947d44e3ad93c3a",
+        "location": {
+          "address": "10424 Gull Point Rd, East Gull Lake, MN 56401, United States",
+          "country_code": "US",
+          "name": "Ernie's on Gull"
+        },
+        "review_text_published": "About 90% of people weren't wearing masks indoors and my chicken sandwich was a little dry."
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          -97.0966150,
+          44.8883030
+        ],
+        "type": "Point"
+      },
+      "properties": {
+        "date": "2020-08-10T00:39:32.984603Z",
+        "five_star_rating_published": 2,
+        "google_maps_url": "https://www.google.com/maps/place//data=!4m2!3m1!1s0x0:0x54e7ec1dd6425dcb",
+        "location": {
+          "address": "1300 9th Ave SE #27, Watertown, SD 57201, United States",
+          "country_code": "US",
+          "name": "Senor Max's"
+        },
+        "review_text_published": "The staff was very friendly and the fried I've cream was really good but the food was terrible. My wife makes better enchiladas and burritos than this place."
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          -93.4248671,
+          44.8590250
+        ],
+        "type": "Point"
+      },
+      "properties": {
+        "date": "2020-08-10T00:36:51.610486Z",
+        "five_star_rating_published": 1,
+        "google_maps_url": "https://www.google.com/maps/place//data=!4m2!3m1!1s0x0:0xcd55cb88618d98d9",
+        "location": {
+          "address": "11611 Leona Rd, Eden Prairie, MN 55344, United States",
+          "country_code": "US",
+          "name": "Caribou Coffee"
+        },
+        "review_text_published": "If I could give this place 0 Stars I would have! The person in front of me didn't know what to order for someone else and decided to go make a phone call. You'd think they would've suspend the transaction and helped the next person (me) but no they just walked away and waited for him to get back so I left. They didn't greet me and weren't wearing their facemasks."
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          -93.2420792,
+          44.6495430
+        ],
+        "type": "Point"
+      },
+      "properties": {
+        "date": "2020-07-09T15:57:28.649173Z",
+        "five_star_rating_published": 1,
+        "google_maps_url": "https://www.google.com/maps/place//data=!4m2!3m1!1s0x0:0x6e1405000644557d",
+        "location": {
+          "address": "20711 Holt Ave, Lakeville, MN 55044, United States",
+          "country_code": "US",
+          "name": "United States Postal Service"
+        },
+        "review_text_published": "Always losing my packages or dropping them off at the wrong address. Plus now you can't even get ahold of anyone when they do screw up. Defund the USPS!"
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          -93.2139867,
+          44.7281324
+        ],
+        "type": "Point"
+      },
+      "properties": {
+        "date": "2020-04-30T15:29:48.340178Z",
+        "five_star_rating_published": 1,
+        "google_maps_url": "https://www.google.com/maps/place//data=!4m2!3m1!1s0x0:0xc9e81f56f12c4651",
+        "location": {
+          "address": "7361 153rd St W, Apple Valley, MN 55124, United States",
+          "country_code": "US",
+          "name": "Office Depot"
+        },
+        "review_text_published": "Only half picked my online order. I told them to cancel my order and it took them a week to refund my account. I won't be ordering with them anymore!"
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          -93.2894142,
+          44.7494159
+        ],
+        "type": "Point"
+      },
+      "properties": {
+        "date": "2020-03-23T17:30:06.963214Z",
+        "five_star_rating_published": 1,
+        "google_maps_url": "https://www.google.com/maps/place//data=!4m2!3m1!1s0x0:0x3d55b3d04df7437",
+        "location": {
+          "address": "810 County Rd 42 W, Burnsville, MN 55337, United States",
+          "country_code": "US",
+          "name": "Target"
+        },
+        "review_text_published": "Horrible security! Someone got robbed IN the store (2-15-2020 10:00PM) and security just stood there and watched. Didn't call 911 or assist the victim in any way."
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          -93.2484527,
+          44.6375081
+        ],
+        "type": "Point"
+      },
+      "properties": {
+        "date": "2020-03-16T21:12:03.344965Z",
+        "five_star_rating_published": 1,
+        "google_maps_url": "https://www.google.com/maps/place//data=!4m2!3m1!1s0x0:0xa5dbe6d9f49142e2",
+        "location": {
+          "address": "8984 215th St W, Lakeville, MN 55044, United States",
+          "name": "Dick's Sanitation Service"
+        },
+        "review_text_published": "They over bill you and hope you don't notice! I won't be doing business with them ever again! Very unprofessional and a scam!"
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          -92.9527918,
+          44.9370556
+        ],
+        "type": "Point"
+      },
+      "properties": {
+        "date": "2020-02-16T00:27:05.803441Z",
+        "five_star_rating_published": 5,
+        "google_maps_url": "https://www.google.com/maps/place//data=!4m2!3m1!1s0x0:0x889e437fe21fb1db",
+        "location": {
+          "address": "803 Bielenberg Dr, Woodbury, MN 55125, United States",
+          "country_code": "US",
+          "name": "Machete Cocina Mexicana"
+        },
+        "review_text_published": "We were welcomed right away. The service was great! Great recommendation on drinks and food!"
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          -93.2365968,
+          45.5003506
+        ],
+        "type": "Point"
+      },
+      "properties": {
+        "date": "2020-02-08T23:38:35.553681Z",
+        "five_star_rating_published": 5,
+        "google_maps_url": "https://www.google.com/maps/place//data=!4m2!3m1!1s0x0:0x91245eb5e66948ea",
+        "location": {
+          "address": "801 MN-65, Isanti, MN 55040, United States",
+          "country_code": "US",
+          "name": "Thunder Brothers Brewery"
+        }
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          -93.1782356,
+          44.7226629
+        ],
+        "type": "Point"
+      },
+      "properties": {
+        "date": "2020-01-22T01:00:36.661162Z",
+        "five_star_rating_published": 2,
+        "google_maps_url": "https://www.google.com/maps/place//data=!4m2!3m1!1s0x0:0xb84df6dc3709e664",
+        "location": {
+          "address": "15610 English Ave Suite 200, Apple Valley, MN 55124, United States",
+          "country_code": "US",
+          "name": "Sweet Treasures"
+        },
+        "review_text_published": "Great cupcakes but they recently upped their price to $6/piece and said it was due to small business costs. That'd be about $72/dozen. Way overpriced! They recently opened up a second location so they must be making enough profit to not raise prices. Won't be going back for $6 cupcakes!"
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          -90.3340624,
+          47.7510477
+        ],
+        "type": "Point"
+      },
+      "properties": {
+        "date": "2019-12-16T00:49:24.558986Z",
+        "five_star_rating_published": 5,
+        "google_maps_url": "https://www.google.com/maps/place//data=!4m2!3m1!1s0x0:0x4df32e3a2925d785",
+        "location": {
+          "address": "15 W Hwy 61, Grand Marais, MN 55604, United States",
+          "country_code": "US",
+          "name": "Hungry Hippie Tacos"
+        }
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          -84.7268295,
+          45.7785110
+        ],
+        "type": "Point"
+      },
+      "properties": {
+        "date": "2019-07-04T21:40:25.609811Z",
+        "five_star_rating_published": 5,
+        "google_maps_url": "https://www.google.com/maps/place//data=!4m2!3m1!1s0x0:0x4557cb0c20076796",
+        "location": {
+          "address": "312 S Huron Ave, Mackinaw City, MI 49701, United States",
+          "country_code": "US",
+          "name": "Mackinac Island Winery"
+        }
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          -77.4747907,
+          37.5560356
+        ],
+        "type": "Point"
+      },
+      "properties": {
+        "date": "2019-04-30T03:42:55.642794Z",
+        "five_star_rating_published": 4,
+        "google_maps_url": "https://www.google.com/maps/place//data=!4m2!3m1!1s0x0:0x412a813dc33813da",
+        "location": {
+          "address": "200 N Arthur Ashe Blvd, Richmond, VA 23220, United States",
+          "country_code": "US",
+          "name": "Virginia Museum of Fine Arts"
+        },
+        "review_text_published": "Very massive, eventually you lose interest. But it was free so that was great!"
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          -77.4529810,
+          37.5404472
+        ],
+        "type": "Point"
+      },
+      "properties": {
+        "date": "2019-04-30T03:42:20.364003Z",
+        "five_star_rating_published": 3,
+        "google_maps_url": "https://www.google.com/maps/place//data=!4m2!3m1!1s0x0:0x19ef4913dcb0b3c0",
+        "location": {
+          "address": "412 S Cherry St, Richmond, VA 23220, United States",
+          "country_code": "US",
+          "name": "Hollywood Cemetery"
+        },
+        "review_text_published": "The self guided tours were a little confusing, multiple arrows/lines and colors. Walking will take a while but driving you might miss something. We also didn't see any restrooms. But it was free so that was nice."
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          -77.4259784,
+          37.5309106
+        ],
+        "type": "Point"
+      },
+      "properties": {
+        "date": "2019-04-30T03:37:14.365332Z",
+        "five_star_rating_published": 4,
+        "google_maps_url": "https://www.google.com/maps/place//data=!4m2!3m1!1s0x0:0xa2e53134d6322c68",
+        "location": {
+          "address": "2000 E Cary St, Richmond, VA 23223, United States",
+          "country_code": "US",
+          "name": "Virginia Holocaust Museum"
+        },
+        "review_text_published": "Free and a wealth of information. Well work the trip. My main complaint though was dealing with all the school tours made it very hard for everyone else to be able to read and lol at everything. Before you go maybe call and see if they'll be any school tours that day."
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          -77.4159111,
+          37.5349306
+        ],
+        "type": "Point"
+      },
+      "properties": {
+        "date": "2019-04-30T03:32:52.514508Z",
+        "five_star_rating_published": 3,
+        "google_maps_url": "https://www.google.com/maps/place//data=!4m2!3m1!1s0x0:0x121fa246eec07af4",
+        "location": {
+          "address": "620 N 25th St, Richmond, VA 23223, United States",
+          "country_code": "US",
+          "name": "Sub Rosa Bakery"
+        },
+        "review_text_published": "Small shop, long line and limited seating. Good pastries but overly buttery and quite messy."
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          -77.4438033,
+          37.5464232
+        ],
+        "type": "Point"
+      },
+      "properties": {
+        "date": "2019-04-30T03:30:21.111111Z",
+        "five_star_rating_published": 5,
+        "google_maps_url": "https://www.google.com/maps/place//data=!4m2!3m1!1s0x0:0xfa52ff5d755f550d",
+        "location": {
+          "address": "123 W Broad St, Richmond, VA 23220, United States",
+          "country_code": "US",
+          "name": "Bar Solita"
+        },
+        "review_text_published": "Great atmosphere and staff. Fast service and good drinks. It was quite expensive but we enjoyed ourselves."
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          -77.2556989,
+          37.3457719
+        ],
+        "type": "Point"
+      },
+      "properties": {
+        "date": "2019-04-30T03:27:51.086403Z",
+        "five_star_rating_published": 3,
+        "google_maps_url": "https://www.google.com/maps/place//data=!4m2!3m1!1s0x0:0x75a5e871770019aa",
+        "location": {
+          "address": "600 Shirley Plantation Rd, Charles City, VA 23030, United States",
+          "country_code": "US",
+          "name": "Upper Shirley Vineyards"
+        },
+        "review_text_published": "Great property and friendly staff. We did the wine tasting. $16/person for 8 1 once pours. We didn't find any that we liked though. I prefer a sweet white but they were all gone dry."
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          -77.2610105,
+          37.3419088
+        ],
+        "type": "Point"
+      },
+      "properties": {
+        "date": "2019-04-30T03:25:29.363360Z",
+        "five_star_rating_published": 3,
+        "google_maps_url": "https://www.google.com/maps/place//data=!4m2!3m1!1s0x0:0x61a0b781dd639e52",
+        "location": {
+          "address": "501 Shirley Plantation Rd, Charles City, VA 23030, United States",
+          "country_code": "US",
+          "name": "Historic Shirley"
+        },
+        "review_text_published": "Didn't do a tour. Way over priced for 2 people $50 and for only the first floor."
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          -77.4745710,
+          37.5341784
+        ],
+        "type": "Point"
+      },
+      "properties": {
+        "date": "2019-04-30T03:21:54.431244Z",
+        "five_star_rating_published": 3,
+        "google_maps_url": "https://www.google.com/maps/place//data=!4m2!3m1!1s0x0:0x4318c1b884a177c4",
+        "location": {
+          "address": "1700 Hampton St, Richmond, VA 23220, United States",
+          "country_code": "US",
+          "name": "Maymont"
+        },
+        "review_text_published": "It's free to walk around, but costs money to do anything more than that. Super small zoo. Hilly so not a place to go if it's difficult to get around. They had a gardening market and they even charged $5 just to get in."
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          -77.4439576,
+          37.5466168
+        ],
+        "type": "Point"
+      },
+      "properties": {
+        "date": "2019-04-30T03:17:17.041875Z",
+        "five_star_rating_published": 2,
+        "google_maps_url": "https://www.google.com/maps/place//data=!4m2!3m1!1s0x0:0x6e564396eaa33cc2",
+        "location": {
+          "address": "201 W Broad St, Richmond, VA 23220, United States",
+          "country_code": "US",
+          "name": "Quirk Hotel Richmond"
+        },
+        "review_text_published": "Great hospitality! I'll be staying elsewhere next time I'm in town. The quirk is way overrated. For the price it's not worth it. There's no parking, vallet only, but there was street parking after 4-6pm, it's $24/day for vallet. To get to the room you walk through the restaurant. You won't be able to sleep in, the beds were super uncomfortable, got 2 full beds instead of queens so my wife and I had to sleep on separate beds and housekeeping kept constantly slamming the doors at 8am. Everything was also was over priced, the mini bar yah charge a fee but yeah I'm not going to pay that, room service the foods already overpriced but then a $3+ delivery fee, like an 8% service fee and then a tip. Nah. Now the location wasn't bad and the area is extremely walkable."
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          -77.4888875,
+          37.5916262
+        ],
+        "type": "Point"
+      },
+      "properties": {
+        "date": "2019-04-30T03:05:20.366577Z",
+        "five_star_rating_published": 3,
+        "google_maps_url": "https://www.google.com/maps/place//data=!4m2!3m1!1s0x0:0xf67c5f1b9f93b718",
+        "location": {
+          "address": "4811 Bethlehem Rd STE A, Richmond, VA 23230, United States",
+          "name": "Blue Bee Cider"
+        },
+        "review_text_published": "Nice atmosphere and great staff. I prefer a sweet cider but all the ciders were dry. My wife and I did both flights and didn't end up liking any of the ciders."
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          -77.4728173,
+          37.5655051
+        ],
+        "type": "Point"
+      },
+      "properties": {
+        "date": "2019-04-30T03:04:39.525550Z",
+        "five_star_rating_published": 5,
+        "google_maps_url": "https://www.google.com/maps/place//data=!4m2!3m1!1s0x0:0x96e2827df5a76659",
+        "location": {
+          "address": "3023 W Marshall St, Richmond, VA 23230, United States",
+          "country_code": "US",
+          "name": "LUNCH.SUPPER!"
+        },
+        "review_text_published": "Fantastic food! I was in Richmond for the weekend and ate there twice. I got the double barrel. Now if you want breakfast the lunch location only seats a max if 25 people."
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          -93.3091956,
+          44.8564927
+        ],
+        "type": "Point"
+      },
+      "properties": {
+        "date": "2019-03-19T13:09:36.015895Z",
+        "five_star_rating_published": 1,
+        "google_maps_url": "https://www.google.com/maps/place//data=!4m2!3m1!1s0x0:0x1d003a9a05d8c2e9",
+        "location": {
+          "address": "8100 Penn Ave S UNIT 103, Bloomington, MN 55431, United States",
+          "country_code": "US",
+          "name": "Dr. Kaye B. Otter, Chiropractor"
+        },
+        "review_text_published": "Ambulance chaser. Don't go here. Now she's still sending me things!"
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          -92.8529397,
+          44.7338732
+        ],
+        "type": "Point"
+      },
+      "properties": {
+        "date": "2019-03-04T01:41:19.630209Z",
+        "five_star_rating_published": 2,
+        "google_maps_url": "https://www.google.com/maps/place//data=!4m2!3m1!1s0x0:0x91a354f4ffab5a98",
+        "location": {
+          "address": "1206 Vermillion St, Hastings, MN 55033, United States",
+          "country_code": "US",
+          "name": "Perkins American Food Co."
+        },
+        "review_text_published": "Horrible service and food. I would not recommend this Perkins."
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          0,
+          0
+        ],
+        "type": "Point"
+      },
+      "properties": {
+        "date": "2019-02-23T00:21:17.778759Z",
+        "five_star_rating_published": 4,
+        "google_maps_url": "https://www.google.com/maps/place//data=!4m2!3m1!1s0x0:0x70a4bb36e0904f4e",
+        "review_text_published": "Best Dickey's around!",
+        "Comment": "No location information is available for this review"
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          -93.2927703,
+          44.7458860
+        ],
+        "type": "Point"
+      },
+      "properties": {
+        "date": "2019-01-16T02:38:27.958229Z",
+        "five_star_rating_published": 1,
+        "google_maps_url": "https://www.google.com/maps/place//data=!4m2!3m1!1s0x0:0x503d7244e1055fb",
+        "location": {
+          "address": "1025 County Rd 42 W, Burnsville, MN 55306, United States",
+          "country_code": "US",
+          "name": "Shogun"
+        },
+        "review_text_published": "Currently being investigated for tax fraud for charging sales tax to the customer and not paying it to the state."
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          -93.2844021,
+          44.7406115
+        ],
+        "type": "Point"
+      },
+      "properties": {
+        "date": "2018-12-29T05:52:06.090184Z",
+        "five_star_rating_published": 2,
+        "google_maps_url": "https://www.google.com/maps/place//data=!4m2!3m1!1s0x0:0x8ea44e366c295c27",
+        "location": {
+          "address": "14400 Buck Hill Rd, Burnsville, MN 55306, United States",
+          "country_code": "US",
+          "name": "TGI Fridays (Perm"
+        },
+        "review_text_published": "Same as other recent reviews. I would usually rate 5 stars but no drink specials, increased prices and holiday gift card promo expires and can only use one at at time. I used to buy hundreds of dollars worth but haven't in a couple years because of that reason. Got rid of the unlimited apps deal as well. I'll be going elsewhere."
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          -93.1758986,
+          44.7160499
+        ],
+        "type": "Point"
+      },
+      "properties": {
+        "date": "2018-11-18T17:11:57.694805Z",
+        "five_star_rating_published": 2,
+        "google_maps_url": "https://www.google.com/maps/place//data=!4m2!3m1!1s0x0:0x764fe5ad886f7432",
+        "location": {
+          "address": "16076 Pilot Knob Rd, Lakeville, MN 55044, United States",
+          "country_code": "US",
+          "name": "Freddy's Frozen Custard & Steakburgers"
+        },
+        "review_text_published": "Burger patties are paper thin and overly salted. Fries and strawberry shake were good. For almost $11 for a combo meal it definitely wasn't worth it. I'd pick Culver's over Freddy's."
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          -121.9557662,
+          36.9745999
+        ],
+        "type": "Point"
+      },
+      "properties": {
+        "date": "2018-10-02T18:04:08.958760Z",
+        "five_star_rating_published": 5,
+        "google_maps_url": "https://www.google.com/maps/place//data=!4m2!3m1!1s0x0:0x2f08f1efc81ca16f",
+        "location": {
+          "address": "1750 Wharf Rd, Capitola, CA 95010, United States",
+          "country_code": "US",
+          "name": "Shadowbrook Restaurant"
+        },
+        "review_text_published": "Awesome place and great food!"
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          -93.2894210,
+          44.8251647
+        ],
+        "type": "Point"
+      },
+      "properties": {
+        "date": "2018-09-28T01:00:19.555277Z",
+        "five_star_rating_published": 1,
+        "google_maps_url": "https://www.google.com/maps/place//data=!4m2!3m1!1s0x0:0x99abe4390f63555a",
+        "location": {
+          "address": "9864 Lyndale Ave S, Bloomington, MN 55420, United States",
+          "country_code": "US",
+          "name": "Oxboro Family Chiropractic, P.A."
+        },
+        "review_text_published": "Ambulance chasers. I was in a car accident and they look in public records for accidents and spam them. I recommend going elsewhere."
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          -93.2830841,
+          44.7107258
+        ],
+        "type": "Point"
+      },
+      "properties": {
+        "date": "2018-09-27T22:07:26.043157Z",
+        "five_star_rating_published": 5,
+        "google_maps_url": "https://www.google.com/maps/place//data=!4m2!3m1!1s0x0:0x1267af860fa69a86",
+        "location": {
+          "address": "10755 165th St W, Lakeville, MN 55044, United States",
+          "country_code": "US",
+          "name": "KFC"
+        },
+        "review_text_published": "Offered a free drink while I waited for an order to go. I also like that they still have the buffet!"
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          -93.3522505,
+          45.0548764
+        ],
+        "type": "Point"
+      },
+      "properties": {
+        "date": "2018-09-24T23:29:08.526905Z",
+        "five_star_rating_published": 1,
+        "google_maps_url": "https://www.google.com/maps/place//data=!4m2!3m1!1s0x0:0x391d26749587ddc9",
+        "location": {
+          "address": "Metro Law Center, 5618 Bass Lake Rd, Minneapolis, MN 55429, United States",
+          "name": "Metro Law Offices, Ltd."
+        },
+        "review_text_published": "Same experience as others. I would go elsewhere. Ambulance chasers!"
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          -93.2400987,
+          44.7919198
+        ],
+        "type": "Point"
+      },
+      "properties": {
+        "date": "2018-09-24T23:21:08.735253Z",
+        "five_star_rating_published": 1,
+        "google_maps_url": "https://www.google.com/maps/place//data=!4m2!3m1!1s0x0:0x281dc3974a8ad439",
+        "location": {
+          "address": "2550 Horizon Dr, Burnsville, MN 55337, United States",
+          "country_code": "US",
+          "name": "McCombs Chiropractic Clinic, Ltd."
+        },
+        "review_text_published": "Ambulance chasers. Don't go here!"
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          -93.2892807,
+          44.7143320
+        ],
+        "type": "Point"
+      },
+      "properties": {
+        "date": "2018-08-22T02:20:09.716823Z",
+        "five_star_rating_published": 1,
+        "google_maps_url": "https://www.google.com/maps/place//data=!4m2!3m1!1s0x0:0xac8777676e2af2f8",
+        "location": {
+          "address": "16205 Kenyon Ave, Lakeville, MN 55044, United States",
+          "country_code": "US",
+          "name": "McDonald's"
+        },
+        "review_text_published": "Skip this one and go to Eagan. This location charges about $1 more than other locations for the same thing."
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          -93.2430642,
+          44.6472623
+        ],
+        "type": "Point"
+      },
+      "properties": {
+        "date": "2018-06-22T13:06:41.546Z",
+        "five_star_rating_published": 5,
+        "google_maps_url": "https://www.google.com/maps/place//data=!4m2!3m1!1s0x0:0x8ca3896f2cc20add",
+        "location": {
+          "address": "20885 Holyoke Ave, Lakeville, MN 55044, United States",
+          "country_code": "US",
+          "name": "Dairy Delite"
+        }
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          -93.1642643,
+          44.8312923
+        ],
+        "type": "Point"
+      },
+      "properties": {
+        "date": "2018-06-22T13:06:06.598Z",
+        "five_star_rating_published": 2,
+        "google_maps_url": "https://www.google.com/maps/place//data=!4m2!3m1!1s0x0:0xc6ad6d380d29af52",
+        "location": {
+          "address": "1335 Town Centre Dr, Eagan, MN 55123, United States",
+          "country_code": "US",
+          "name": "Applebee's Grill + Bar"
+        },
+        "review_text_published": "Food wasn't good and either was the service."
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          -93.1922333,
+          45.0265831
+        ],
+        "type": "Point"
+      },
+      "properties": {
+        "date": "2018-06-21T02:53:07.015Z",
+        "five_star_rating_published": 1,
+        "google_maps_url": "https://www.google.com/maps/place//data=!4m2!3m1!1s0x0:0x456bbbacadffc07d",
+        "location": {
+          "address": "2845 I-35W, Roseville, MN 55113, United States",
+          "country_code": "US",
+          "name": "Rosedale Chevrolet"
+        }
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          -93.1851988,
+          45.0121972
+        ],
+        "type": "Point"
+      },
+      "properties": {
+        "date": "2018-05-25T03:53:32.268Z",
+        "five_star_rating_published": 1,
+        "google_maps_url": "https://www.google.com/maps/place//data=!4m2!3m1!1s0x0:0xe9b9935a4966b288",
+        "location": {
+          "address": "2350 Cleveland Ave N, Roseville, MN 55113, United States",
+          "country_code": "US",
+          "name": "Senser's"
+        },
+        "review_text_published": "Drunk drivers! Should be out of business!"
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          -93.1358912,
+          44.9402316
+        ],
+        "type": "Point"
+      },
+      "properties": {
+        "date": "2018-04-15T14:12:48.758Z",
+        "five_star_rating_published": 3,
+        "google_maps_url": "https://www.google.com/maps/place//data=!4m2!3m1!1s0x0:0x648f9575f57add72",
+        "location": {
+          "address": "857 Grand Ave, St Paul, MN 55105, United States",
+          "country_code": "US",
+          "name": "Billy's on Grand"
+        },
+        "review_text_published": "Great atmosphere and server but the food sucked, it was empty and still took forever to get our food, and the food and drinks were expensive."
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          -92.6410959,
+          44.9725956
+        ],
+        "type": "Point"
+      },
+      "properties": {
+        "date": "2018-01-22T04:27:36.579Z",
+        "five_star_rating_published": 3,
+        "google_maps_url": "https://www.google.com/maps/place//data=!4m2!3m1!1s0x0:0xc78179c0ea1711f4",
+        "location": {
+          "address": "772 Kinney Rd, Hudson, WI 54016, United States",
+          "country_code": "US",
+          "name": "Badlands Snow Park"
+        },
+        "review_text_published": "Really great place to go tubing! Our only complaint was the customers. They'd go down the hill and would make 0 attempt at slowing down or stopping. They'd just wipe out anyone in their way. Almost no one would put their feet down and attempt to slow down. Multiple people in my group got wiped out including children trying to get out of their way. Should either put some cones down at the bottom of the hill and tell the people to try stopping before they move on to the other hills or have more people at the bottom making sure people are safe."
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          -93.3512420,
+          44.9683303
+        ],
+        "type": "Point"
+      },
+      "properties": {
+        "date": "2017-10-23T01:02:58.138Z",
+        "five_star_rating_published": 4,
+        "google_maps_url": "https://www.google.com/maps/place//data=!4m2!3m1!1s0x0:0xfe9f32bd8f649c42",
+        "location": {
+          "address": "1500 Park Pl Blvd, Minneapolis, MN 55416, United States",
+          "country_code": "US",
+          "name": "DoubleTree by Hilton Hotel Minneapolis - Park Place"
+        },
+        "review_text_published": "Danielle from costumer service was amazing and a 5 star employee!"
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          -93.2417790,
+          44.8558600
+        ],
+        "type": "Point"
+      },
+      "properties": {
+        "date": "2017-10-03T22:11:34.210Z",
+        "five_star_rating_published": 1,
+        "google_maps_url": "https://www.google.com/maps/place//data=!4m2!3m1!1s0x0:0xfb388473243e16ea",
+        "location": {
+          "address": "332 North Garden, Bloomington, MN 55425, United States",
+          "country_code": "US",
+          "name": "Shake Shack Mall of America"
+        },
+        "review_text_published": "For all the hipe and price it definitely wasn't what it should've been. The food sucked. The burger was grey, the bun was soggy, and the price was way too much. My wife and I each had a burger and shared a fry and drink and it was $24. Yah won't be back."
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          -87.4828643,
+          31.1027374
+        ],
+        "type": "Point"
+      },
+      "properties": {
+        "date": "2017-10-01T16:17:42.662Z",
+        "five_star_rating_published": 1,
+        "google_maps_url": "https://www.google.com/maps/place//data=!4m2!3m1!1s0x0:0xbe9b65d0c9eec48b",
+        "location": {
+          "address": "303 Poarch Rd, Atmore, AL 36502, United States",
+          "country_code": "US",
+          "name": "Wind Creek Atmore"
+        },
+        "review_text_published": "Don't gamble here! Even if you win a $1.4 million jackpot they won't pay it out and they're above the law! Just Google it and you'll see multiple cases of not paying out winnings. I won't be gambling here."
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          -83.7493361,
+          42.2806056
+        ],
+        "type": "Point"
+      },
+      "properties": {
+        "date": "2017-08-10T21:05:47.952Z",
+        "five_star_rating_published": 1,
+        "google_maps_url": "https://www.google.com/maps/place//data=!4m2!3m1!1s0x0:0x1248b9616beafce3",
+        "location": {
+          "address": "112 W Washington St, Ann Arbor, MI 48104, United States",
+          "country_code": "US",
+          "name": "Café Zola"
+        }
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          11.0760396,
+          49.4502284
+        ],
+        "type": "Point"
+      },
+      "properties": {
+        "date": "2017-06-29T02:27:26.063Z",
+        "five_star_rating_published": 5,
+        "google_maps_url": "https://www.google.com/maps/place//data=!4m2!3m1!1s0x0:0xbc09cd995ffc05d5",
+        "location": {
+          "address": "Heldengäßchen, 90402 Nürnberg, Germany",
+          "country_code": "DE",
+          "name": "Karakaya Döner"
+        }
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          -93.3088262,
+          44.5726044
+        ],
+        "type": "Point"
+      },
+      "properties": {
+        "date": "2017-05-15T16:13:56.308Z",
+        "five_star_rating_published": 2,
+        "google_maps_url": "https://www.google.com/maps/place//data=!4m2!3m1!1s0x0:0x6ec21a9f897c6a28",
+        "location": {
+          "address": "10491 260th St E, Elko, MN 55020, United States",
+          "country_code": "US",
+          "name": "End Zone Bar & Grill"
+        },
+        "review_text_published": "Food was mediocre. Our main problem was the water and pop tasted like you bit your lip. I'm assuming to much iron in the water made it taste like blood. It was very disgusting. Service was very slow even though it wasn't at all busy. The couple we were with said the bloody marry tasted really funny and didn't end up drinking it. We won't be back. Seasoned sour cream an waffle fries were good though."
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          -93.3885723,
+          45.1985235
+        ],
+        "type": "Point"
+      },
+      "properties": {
+        "date": "2017-02-26T16:33:00.285Z",
+        "five_star_rating_published": 1,
+        "google_maps_url": "https://www.google.com/maps/place//data=!4m2!3m1!1s0x0:0x36d626afebb8b3fb",
+        "location": {
+          "address": "214 Jackson St, Anoka, MN 55303, United States",
+          "country_code": "US",
+          "name": "Billy's Bar & Grill"
+        },
+        "review_text_published": "What a dive and I don't mean that in a good way! Went there for a birthday party. Was supposed to be karaoke night but the person ended up quitting and they ended up having rap night instead. It was definitely not the right vibe and clientele for the place. Won't be going back again."
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          -93.2868151,
+          44.6979129
+        ],
+        "type": "Point"
+      },
+      "properties": {
+        "date": "2017-01-19T17:10:18.577Z",
+        "five_star_rating_published": 1,
+        "google_maps_url": "https://www.google.com/maps/place//data=!4m2!3m1!1s0x0:0x6ad6ff57c2ee96ab",
+        "location": {
+          "address": "17305 Kenrick Ave, Lakeville, MN 55044, United States",
+          "country_code": "US",
+          "name": "Pizza Hut"
+        },
+        "review_text_published": "Horrible! I ended up waiting 20+ minutes after they said it'd be ready. When I got there the women at the register was complaining about her pizza. So I took a seat, waited 20 min and then more people came in and they helped them. No one asked can I help you. After waiting 20 min they said it'd be ready in another 8 min. There was also another person standing there waiting for their carryout the whole time I was there and right before I complained they called his name. But I noticed his order was there ready the whole time I was there. I ended up cancelling and going elsewhere."
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          -93.1362016,
+          44.9397630
+        ],
+        "type": "Point"
+      },
+      "properties": {
+        "date": "2016-07-06T01:14:20.814Z",
+        "five_star_rating_published": 2,
+        "google_maps_url": "https://www.google.com/maps/place//data=!4m2!3m1!1s0x0:0x313b82abc188523b",
+        "location": {
+          "address": "850 Grand Ave Suite No 5, St Paul, MN 55105, United States",
+          "country_code": "US",
+          "name": "Cafe Latte"
+        },
+        "review_text_published": "The cakes are great but the service was horrible.  Hopefully the new person does a way better job than Ivy did. Never returned calls, management said age skylark call us back but never did. Was not a good experience to plan my wedding with them."
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          -93.2563589,
+          44.6552402
+        ],
+        "type": "Point"
+      },
+      "properties": {
+        "date": "2016-07-06T01:10:49.419Z",
+        "five_star_rating_published": 2,
+        "google_maps_url": "https://www.google.com/maps/place//data=!4m2!3m1!1s0x0:0xefd938b835115729",
+        "location": {
+          "address": "9380 202nd St W, Lakeville, MN 55044, United States",
+          "country_code": "US",
+          "name": "Friedges Landscaping Inc"
+        },
+        "review_text_published": "The gardening soil sucked. It had plastic spoons,  glass and full of rocks. Wouldn't use their gardening soil again."
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          -93.3310595,
+          44.7459579
+        ],
+        "type": "Point"
+      },
+      "properties": {
+        "date": "2016-07-06T01:08:17.598Z",
+        "five_star_rating_published": 1,
+        "google_maps_url": "https://www.google.com/maps/place//data=!4m2!3m1!1s0x0:0xb886f5bcfce5e1dd",
+        "location": {
+          "address": "4111 Egan Dr, Savage, MN 55378, United States",
+          "country_code": "US",
+          "name": "Taco John's"
+        },
+        "review_text_published": "Yep still sucks! The food was alright but the service sucked! First of took 10 min for six tacos and some potatoes. Then they charged us for a churro and didn't give it to us. The tacos were just thrown together with all the meet on one side.  The last time they called me a lier when they charged me for a large order and I said small. Even management had an aditude. I'll be going elsewhere from now on!!!"
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          -93.4324876,
+          44.8538105
+        ],
+        "type": "Point"
+      },
+      "properties": {
+        "date": "2015-11-22T00:37:12.551Z",
+        "five_star_rating_published": 2,
+        "google_maps_url": "https://www.google.com/maps/place//data=!4m2!3m1!1s0x0:0xeb7a2214c82c8f3d",
+        "location": {
+          "address": "8335 Crystal View Rd, Eden Prairie, MN 55344, United States",
+          "country_code": "US",
+          "name": "Panino Brothers"
+        },
+        "review_text_published": "The food was mediocre, finances salad was bland, cheap quality and expensive. But the worst part was the service. My parents and I both bought a groupon, we read the fine print and it didn't say anything like limit one per table or one per group and they wouldn't let us use them both and we don't live near by. The staff was not helpful at all. Won't be going back again and wouldn't recommend it to friends and family."
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          -92.7827861,
+          44.9009321
+        ],
+        "type": "Point"
+      },
+      "properties": {
+        "date": "2015-09-12T17:20:14.721Z",
+        "five_star_rating_published": 1,
+        "google_maps_url": "https://www.google.com/maps/place//data=!4m2!3m1!1s0x0:0xb54da5adcc9c8a6a",
+        "location": {
+          "address": "3291 St Croix Trail S, Afton, MN 55001, United States",
+          "name": "Afton*Hudson Cruise Lines"
+        },
+        "review_text_published": "We experienced the same issues as others have stated. I agree you do serve carnitas but definetly aren't serving fajitas. They don't start serving the food till the cruise is half over and they ask you to wait till everyone's had a turn but then they don't tell you when everyone's had a turn so you're being respectful and waiting but then the boat docks. Do yah it is unlimited but you never get a chance to go back up. My fiance ended up getting severely sick and blamed it on the food. The drinks are pre mixed margaritas and charge $8. The staff also started prepping for a wedding, changing table cloths and asking customers to switch tables before the cruise was even over. Definitely not worth even going with a groupon. I would not recommend this to anyone."
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          -91.8407249,
+          45.3005731
+        ],
+        "type": "Point"
+      },
+      "properties": {
+        "date": "2015-08-22T04:25:42.959Z",
+        "five_star_rating_published": 2,
+        "google_maps_url": "https://www.google.com/maps/place//data=!4m2!3m1!1s0x0:0x1e869713ce626e85",
+        "location": {
+          "address": "1543 6 1/2 Ave, Hillsdale, WI 54733, United States",
+          "country_code": "US",
+          "name": "The Enchanted Barn"
+        },
+        "review_text_published": "I loved the venue itself. I loved the features, landscaping, and it just really had a rustic feel. However we drove 2 hrs to see the place and had to share our tour with another couple and their family. We had some issues with the place but decided to over look them and decided to go with the enchanted barn. Later we ended up regretting that decision, there was a severe lack of communication on the part of the venue, we made multiple calls and emails and had a really hard time getting a hold of anyone. We mailed our deposit to book the venue and never received a phone call or even an email saying thanks and what the next steps would be. When we received the contract we started noticing a lot of issues. First he says he's a \"foodie\" so you have to go with his caterer, but you can go with your own but then they charge you a $7.50/plate fee and he has to approve the vendor first. They have a food tasting that is only available on one specific day and if you can't make it for some reason its a $150 fee to have a private tasting. Every vendor he recommended were locals and way over priced or they never responded. The barn is in a dry township so you can give alcohol away but you can't have a cash bar, and only certain people on a list can have hard liquor. Who knew there was any dry places in WI! There is the \"shanti\" next door that you can rent the whole thing or half, but if its half you may end up with other random guests to share it with during your stay. It's also priced the same, if not more than hotels and some of the beds are futons. Expect to be nickle and dimed like crazy. Everything is .50/guest here, $2/guest there, and up charges if you want anything other than the basic package. Your $13k wedding will end up being $40k! After we booked our day we were really excited to get started planning and working with the venue. However he just told us that they don't start planning until a couple months before your date, and we didn't feel comfortable just putting everything in their hands and see how it turns out. When we decided to cancel and go with another venue he had all kinds of excuses why we didn't get calls, why we didn't receive any emails, why things are priced the way they are. He did refund the money right away and apologize for the issues but ultimately we decided this wasn't the venue we dreamed of."
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          -91.8935200,
+          44.3042130
+        ],
+        "type": "Point"
+      },
+      "properties": {
+        "date": "2015-08-22T04:01:17.196Z",
+        "five_star_rating_published": 4,
+        "google_maps_url": "https://www.google.com/maps/place//data=!4m2!3m1!1s0x0:0xef2d58d8a99d4fad",
+        "location": {
+          "address": "S2015 Grapeview Ln, Alma, WI 54610, United States",
+          "country_code": "US",
+          "name": "Danzinger Vineyards"
+        },
+        "review_text_published": "Staff was very inviting! The free wine tasting was nice but limited but to try the others was a pretty reasonable price. A really nice patio to sit on, enjoy the view and have a glass or share a bottle of wine. The vineyard over looks Alma on the bluff. They also offer free popcorn in the back."
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          -90.1356236,
+          43.0994998
+        ],
+        "type": "Point"
+      },
+      "properties": {
+        "date": "2015-08-22T03:58:11.711Z",
+        "five_star_rating_published": 4,
+        "google_maps_url": "https://www.google.com/maps/place//data=!4m2!3m1!1s0x0:0x8fe1bb5755f6831",
+        "location": {
+          "address": "5754 WI-23, Spring Green, WI 53588, United States",
+          "country_code": "US",
+          "name": "The House on the Rock"
+        },
+        "review_text_published": "We had a really good time walking through the House on the Rock. Its really something you can't describe and just have to go and see it for yourself. Make sure to go early to avoid the crowds because it is a little small. The ice cream was a nice treat in the middle but the pizza was terrible and there really wasn't any other food options. It took us about 4 1/2 hours and we rushed through section one because it was to crowded and we stopped for food. Definitely a must see!"
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          -90.1388244,
+          42.9890365
+        ],
+        "type": "Point"
+      },
+      "properties": {
+        "date": "2015-08-22T03:53:22.915Z",
+        "five_star_rating_published": 1,
+        "google_maps_url": "https://www.google.com/maps/place//data=!4m2!3m1!1s0x0:0xe94f5acfe2d58a68",
+        "location": {
+          "address": "3591 WI-23, Dodgeville, WI 53533, United States",
+          "country_code": "US",
+          "name": "The House on the Rock Inn"
+        },
+        "review_text_published": "I found it easier to just list out the pros and cons\n\nCons\nBooked someone else under our reservation.\nWorst beds ever fiance didn't sleep at all.\nTowels were tattered, worn and over bleached.\nCarpet was gross, we even found a piece of bacon on the floor.\nContinental breakfast was cold cereal and donuts cut in 1/4. It was also a mad dash and very hectic. We ended up going to town to get breakfast.\nWhen we got back from visiting the House On The Rock we had a sign on the door that said don't drink or bath in the water because there was bacteria in the water. We already had drinks that had sat in ice from the ice machine that we didn't feel safe drinking.\nThe hot tub was over chlorinated and the pool was cold.\nThe WiFi was horrible and the tv was so old the only input was coaxial with a digital tuner.\nAnd for the price I'd expect WAY better for $350.\n\nPros\nClose to the House On The Rock and a state park\nClose to a small town with a good bbq place (Bob's Bitchin BBQ)\nFriendly Staff\n\nI would never stay there again and would recommend finding somewhere else!"
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          -103.2275753,
+          44.0814044
+        ],
+        "type": "Point"
+      },
+      "properties": {
+        "date": "2015-05-04T02:20:56.119Z",
+        "five_star_rating_published": 2,
+        "google_maps_url": "https://www.google.com/maps/place//data=!4m2!3m1!1s0x0:0xc08ce2054be36221",
+        "location": {
+          "address": "610 Main St, Rapid City, SD 57701, United States",
+          "country_code": "US",
+          "name": "Firehouse Brewing Company"
+        },
+        "review_text_published": "They have a beer menu but they only offer a subset of their options. They left the fat cap on the brisket and sliced it super thin. I'd prefer to have it pencil thick. Had a few options for bbq sauce but didn't find any appealing. The baked beans were super dry, took one bite and that was it. The mac and cheese was basically Velveeta and noodles. My fiance got a burger that was just a pre formed burger, not fresh and no taste. The waitress didn't seem to know much about the beer selection. We also had a table full of drunks sat next to us. Wouldn't return again."
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          -103.4253179,
+          43.8927583
+        ],
+        "type": "Point"
+      },
+      "properties": {
+        "date": "2015-05-04T02:11:28.377Z",
+        "five_star_rating_published": 2,
+        "google_maps_url": "https://www.google.com/maps/place//data=!4m2!3m1!1s0x0:0xbe6d2a293455e415",
+        "location": {
+          "address": "124 Winter Street Hwy 16A, Main Street, Keystone, SD 57751, United States",
+          "country_code": "US",
+          "name": "Red Garter Saloon"
+        },
+        "review_text_published": "Wouldn't go back. My fiance and I went for dinner and both got burgers. The burgers were mediocre, fries were soggy but the onion rings were good and so was the service. Quick and ate outside. Lots of flies though."
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          -93.1885184,
+          44.9174524
+        ],
+        "type": "Point"
+      },
+      "properties": {
+        "date": "2015-04-29T20:05:33.574Z",
+        "five_star_rating_published": 1,
+        "google_maps_url": "https://www.google.com/maps/place//data=!4m2!3m1!1s0x0:0x17806629313f225",
+        "location": {
+          "address": "2082 Ford Pkwy, St Paul, MN 55116, United States",
+          "country_code": "US",
+          "name": "Chipotle Mexican Grill"
+        },
+        "review_text_published": "They charge you for a quesadilla and a burrito if you order a Quesarito. I've ordered one plenty of times and this is the only location that actually charges extra for one."
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          -93.3003659,
+          44.7456917
+        ],
+        "type": "Point"
+      },
+      "properties": {
+        "date": "2015-04-29T20:00:59.623Z",
+        "five_star_rating_published": 2,
+        "google_maps_url": "https://www.google.com/maps/place//data=!4m2!3m1!1s0x0:0x39f0091e31e477fd",
+        "location": {
+          "address": "1605 County Rd 42 W, Burnsville, MN 55306, United States",
+          "country_code": "US",
+          "name": "Papa John's Pizza"
+        },
+        "review_text_published": "Great pizza, bad customer service. I paid online for my pizza went in and asked for an extra garlic dipping sauce, and he says \"2 for $1\", well i paid online so i don't have a buck, he says ok have a nice day. Nickle and dime you for a dipping sauce. I'll be going elsewhere from now on!"
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          0,
+          0
+        ],
+        "type": "Point"
+      },
+      "properties": {
+        "date": "2015-04-29T19:50:54.749Z",
+        "five_star_rating_published": 1,
+        "google_maps_url": "https://www.google.com/maps/place//data=!4m2!3m1!1s0x0:0x44f6242d21abe078",
+        "review_text_published": "Just called Charter because I got a letter in the mail saying my bill would go up next month. So I called to ask if there were any discounts available and the woman said \"I'm sorry your budget can't afford our basic cable package\". I then asked to be transferred to the cancellation department and she said that they no longer have a cancellation department and all I'd need to do is bring the equipment to a service center and they'd cancel the account. There internet is spotty, if power goes out you need to have a service call to get the cable boxes working again. I wouldn't recommend Charter. I'll be switching when I get home.",
+        "Comment": "No location information is available for this review"
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          -93.4407272,
+          44.6307068
+        ],
+        "type": "Point"
+      },
+      "properties": {
+        "date": "2014-09-29T23:53:56.503Z",
+        "five_star_rating_published": 2,
+        "google_maps_url": "https://www.google.com/maps/place//data=!4m2!3m1!1s0x0:0x9e1fee3c568344c9",
+        "location": {
+          "address": "22000 Panama Ave, Prior Lake, MN 55372, United States",
+          "country_code": "US",
+          "name": "Doherty's Tavern"
+        },
+        "review_text_published": "First impressions are lasting impressions. The bar is really small, but the menu is even smaller. The food was either burnt or undercooked, but I'd you're going for a drink and the game; it's great."
+      },
+      "type": "Feature"
+    }
+  ]
+}

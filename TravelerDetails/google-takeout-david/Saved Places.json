@@ -1,0 +1,216 @@
+{
+  "type": "FeatureCollection",
+  "features": [
+    {
+      "geometry": {
+        "coordinates": [
+          -90.0742804,
+          29.9477682
+        ],
+        "type": "Point"
+      },
+      "properties": {
+        "date": "2025-05-14T23:15:01Z",
+        "google_maps_url": "http://maps.google.com/?cid=9309299706220682468",
+        "location": {
+          "address": "701 Baronne St, New Orleans, LA 70113, United States",
+          "country_code": "US",
+          "name": "Rouses Market"
+        }
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          -83.5562430,
+          43.0198961
+        ],
+        "type": "Point"
+      },
+      "properties": {
+        "date": "2023-01-27T19:35:21Z",
+        "google_maps_url": "http://maps.google.com/?cid=8774951510505508642",
+        "location": {
+          "address": "1015 N Irish Rd, Davison, MI 48423, United States",
+          "country_code": "US",
+          "name": "Black Rock Bar & Grill"
+        }
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          0,
+          0
+        ],
+        "type": "Point"
+      },
+      "properties": {
+        "date": "2022-12-16T23:43:06Z",
+        "google_maps_url": "http://maps.google.com/?q=3902+138th+St,+Chippewa+Falls,+WI+54729&ftid=0x87f8a5c78fa019ff:0x66c29a9465bf297f",
+        "Comment": "No location information is available for this saved place"
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          0,
+          0
+        ],
+        "type": "Point"
+      },
+      "properties": {
+        "date": "2022-06-17T03:02:23Z",
+        "google_maps_url": "http://maps.google.com/?q=133+S+Piatt+St,+Monticello,+IL+61856&ftid=0x880cb3900c20107d:0xd39dac903bbbee28",
+        "Comment": "No location information is available for this saved place"
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          0,
+          0
+        ],
+        "type": "Point"
+      },
+      "properties": {
+        "date": "2022-06-14T18:40:39Z",
+        "google_maps_url": "http://maps.google.com/?q=1519+E+Main+St,+Richmond,+VA+23219&ftid=0x89b111194987f4a9:0x32491333abf7af83",
+        "Comment": "No location information is available for this saved place"
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          0,
+          0
+        ],
+        "type": "Point"
+      },
+      "properties": {
+        "date": "2022-05-31T23:17:04Z",
+        "google_maps_url": "http://maps.google.com/?q=The+Diamond,+Richmond,+VA+23220&ftid=0x89b116a597d4df25:0x6d459a745d858fc0",
+        "Comment": "No location information is available for this saved place"
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          -77.4735116,
+          37.5663095
+        ],
+        "type": "Point"
+      },
+      "properties": {
+        "date": "2022-05-16T17:28:13Z",
+        "google_maps_url": "http://maps.google.com/?cid=13255584685504109982",
+        "location": {
+          "address": "3113 W Marshall St, Richmond, VA 23230, United States",
+          "name": "The Nest Apartments"
+        }
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          -94.1970049,
+          46.6559499
+        ],
+        "type": "Point"
+      },
+      "properties": {
+        "date": "2020-08-17T01:23:12Z",
+        "google_maps_url": "http://maps.google.com/?cid=6914241763270571326",
+        "location": {
+          "address": "34757 Co Rd 39, Pequot Lakes, MN 56472, United States",
+          "country_code": "US",
+          "name": "Norway Ridge Supper Club"
+        }
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          -103.7196834,
+          44.1245346
+        ],
+        "type": "Point"
+      },
+      "properties": {
+        "date": "2020-03-23T16:34:13Z",
+        "google_maps_url": "http://maps.google.com/?cid=9731705843729010431",
+        "location": {
+          "address": "22635 N Rochford Rd, Hill City, SD 57745, United States",
+          "country_code": "US",
+          "name": "Moonshine Gulch Saloon"
+        }
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          14.2189470,
+          40.5482505
+        ],
+        "type": "Point"
+      },
+      "properties": {
+        "date": "2019-09-15T16:11:44Z",
+        "google_maps_url": "http://maps.google.com/?cid=591484884845079825",
+        "location": {
+          "address": "Via Migliara, 15, 80071 Anacapri NA, Italy",
+          "country_code": "IT",
+          "name": "Farm of the Sun"
+        }
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          -72.5936771,
+          41.2813708
+        ],
+        "type": "Point"
+      },
+      "properties": {
+        "date": "2018-03-24T21:53:04Z",
+        "google_maps_url": "http://maps.google.com/?cid=886079090138217760",
+        "location": {
+          "address": "52 Wall St, Madison, CT 06443, United States",
+          "country_code": "US",
+          "name": "Moxie"
+        }
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          -104.8827470,
+          39.5541090
+        ],
+        "type": "Point"
+      },
+      "properties": {
+        "date": "2016-11-15T18:10:52Z",
+        "google_maps_url": "http://maps.google.com/?cid=14494932736967770875",
+        "location": {
+          "address": "9230 Park Meadows Dr, Lone Tree, CO 80124, United States",
+          "country_code": "US",
+          "name": "iFLY Indoor Skydiving - Denver"
+        }
+      },
+      "type": "Feature"
+    }
+  ]
+}
